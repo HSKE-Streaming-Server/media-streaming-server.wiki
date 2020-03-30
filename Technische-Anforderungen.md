@@ -10,6 +10,23 @@
 # OUTPUT: Videokonvertierung zu Codec XYZ
 
 # Client-Webseite
+
+## Anforderungen
+
+### Funktional Anforderungen:
+
+* Die Website soll Video streamen.
+* Die Website soll ein Link von dem Streaming Server erhalten.
+* Die Website soll ein Media Player verwenden.
+* Der Client könnte die Qualität und Bitrate einstellen.
+* Der Client könnte ein bestimmtes Stream auswählen
+* Die Website könnte ein Login system verwenden.
+* Der Benutzer kann zwischen verschiedenen Streams wählen
+
+### Nicht Funktional Anforderungen:
+
+* Die Webseite soll einfach zu verwenden sein.
+
 ## Userstories
 
 Die folgenden Userstories sind nach der vorlage aus SWT1 erstellt:
