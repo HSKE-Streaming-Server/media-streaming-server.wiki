@@ -10,3 +10,15 @@
 # OUTPUT: Videokonvertierung zu Codec XYZ
 
 # Client-Webseite
+
+* Als Benutzer möchte ich das Video pausieren können
+* Als Benutzer möchte ich das Video fortsetzen können
+* Als Benutzer möchte ich die Bitrate festlegen können
+* Als Benutzer möchte ich den Videocodec festlegen können (Wahrscheinlich nur einer, der dann alles kann)
+* Als Benutzer möchte ich die Lautstärke des Stream festlegen können
+* Als Benutzer möchte ich das Video in Vollbild sehen können
+* Als Benutzer möchte ich das Video minimieren können
+* Als Benutzer möchte ich die Auflösung festlegen können (oder über codec?)
+* (Optional) Untertitel anzeigen lassen
+* (Optional) Geschwindigkeit 
+* (Optional) nächstes Video wenn Mediathek
