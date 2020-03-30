@@ -4,7 +4,7 @@
 * Es muss möglich sein, alle frei empfangbaren Sender über den TV-Stick zu grabben
 * Es muss möglich sein, jederzeit den momentanen Sender umzuschalten
 * Es muss möglich sein, eine Liste der empfangbaren Sender zu ermitteln
-
+* Der aktuell angeschaute Kanal muss an die Output-Pipeline weitergegeben werden
 # INPUT 2: Grabbing von Videodaten durch Verbindungen zu Mediatheken
 
 # OUTPUT: Videokonvertierung zu Codec XYZ
