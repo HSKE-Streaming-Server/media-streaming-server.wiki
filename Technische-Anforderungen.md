@@ -12,6 +12,7 @@
 # Client-Webseite
 
 ___Video-Player:___
+* Als Benutzer möchte ich zwischen verschiedenen medien wählen können so dass ich immer das Streamen kann, was ich gerade sehen will.
 * Als Benutzer möchte ich das Video pausieren können
 * Als Benutzer möchte ich das Video fortsetzen können
 * Als Benutzer möchte ich den Videocodec (Bitrate) festlegen können
@@ -22,3 +23,5 @@ ___Video-Player:___
 * (Optional) Untertitel anzeigen lassen
 * (Optional) Geschwindigkeit 
 * (Optional) nächstes Video wenn Mediathek
+* (Optional) Als Benutzer möchte ich mich einloggen können so dass nur ich auf meine medien zugreifen kann
+* (Optional) Als Benutzer  möchte ich mich ausloggen können so dass niemand in meiner Abwesenheit meinen Account nutzen kann.
