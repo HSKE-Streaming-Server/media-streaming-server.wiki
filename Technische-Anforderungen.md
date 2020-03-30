@@ -11,6 +11,7 @@
 
 # Client-Webseite
 
+___Video-Player:___
 * Als Benutzer möchte ich das Video pausieren können
 * Als Benutzer möchte ich das Video fortsetzen können
 * Als Benutzer möchte ich den Videocodec (Bitrate) festlegen können
