@@ -10,8 +10,16 @@
 # OUTPUT: Videokonvertierung zu Codec XYZ
 
 # Client-Webseite
+## Userstories
 
-___Video-Player:___
+Die folgenden Userstories sind nach der vorlage aus SWT1 erstellt:
+
+```
+Als <Benutzerrolle>
+Möchte ich <Funktionalität/Systemverhalten>
+So dass <fachlicher Wert für den Benutzer/Kunden bzw. wirtschaftlicher Nutzen>
+
+```
 * Als Benutzer möchte ich zwischen verschiedenen medien wählen können so dass ich immer das Streamen kann, was ich gerade sehen will.
 * Als Benutzer möchte ich das Video pausieren können
 * Als Benutzer möchte ich das Video fortsetzen können
