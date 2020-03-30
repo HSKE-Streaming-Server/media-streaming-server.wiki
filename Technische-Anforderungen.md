@@ -13,12 +13,11 @@
 
 * Als Benutzer möchte ich das Video pausieren können
 * Als Benutzer möchte ich das Video fortsetzen können
-* Als Benutzer möchte ich die Bitrate festlegen können
-* Als Benutzer möchte ich den Videocodec festlegen können
+* Als Benutzer möchte ich den Videocodec (Bitrate) festlegen können
 * Als Benutzer möchte ich die Lautstärke des Stream festlegen können
 * Als Benutzer möchte ich das Video in Vollbild sehen können
 * Als Benutzer möchte ich das Video minimieren können
-* Als Benutzer möchte ich die Auflösung festlegen können (oder über codec?)
+* Als Benutzer möchte ich die Auflösung festlegen können
 * (Optional) Untertitel anzeigen lassen
 * (Optional) Geschwindigkeit 
 * (Optional) nächstes Video wenn Mediathek
