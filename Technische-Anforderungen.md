@@ -8,7 +8,12 @@
 # INPUT 2: Grabbing von Videodaten durch Verbindungen zu Mediatheken
 
 # OUTPUT: Videokonvertierung zu Codec XYZ
-
+* Die Codecs der Helferbibliothek müssen vom Player unterstützt werden
+* Die Bibliothek muss eine breite Auswahl an Codecs enthalten.
+* Das Codieren und Decodieren muss möglichst performant sein.
+* Die Bibliothek sollte die Möglichkeit zur Hardwarebeschleunigung bieten.
+* Das Codieren muss die Datei möglichst stark komprimieren.
+* Das Codieren sollte möglichst verlustfrei sein.
 # Client-Webseite
 
 ## Anforderungen
