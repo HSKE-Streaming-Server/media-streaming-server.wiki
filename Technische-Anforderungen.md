@@ -11,7 +11,7 @@
 * Die Codecs der Helferbibliothek müssen vom Player unterstützt werden
 * Die Bibliothek muss eine breite Auswahl an Codecs enthalten.
 * Das Codieren und Decodieren muss möglichst performant sein.
-* Die Bibliothek sollte die Möglichkeit zur Hardwarebeschleunigung bieten.
+* Die Bibliothek sollte GPU-Beschleunigt werden können.
 * Das Codieren muss die Datei möglichst stark komprimieren.
 * Das Codieren sollte möglichst verlustfrei sein.
 # Client-Webseite
