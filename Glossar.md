@@ -1,0 +1,35 @@
+# Über dieses Dokument
+Der Sinn dieses Dokuments ist die einheitliche Definition von Begriffen. Dies ist nötig, da wir im Team alle unterschiedliche Levels von Wissen zu diversen Themen haben, aber dennoch diese Begrifflichkeiten zum Kommunizieren brauchen. Dieses Glossar soll also als ein "Nachschlagewerk" dienen, falls ein Begriff mal nicht vollständig bekannt ist. Es enthält außerdem weiterführende Links zu Informationsquellen, welche noch tiefer ins Detail gehen. Alle Angaben natürlich wie immer ohne Gewähr und ohne Gewehr.
+
+***
+
+# Glossar
+## Videokompression
+"Videokompression dient zur Reduzierung der Datenrate eines digitalisierten Videosignals, um es einfacher speichern oder übertragen zu können" [[Wikipediaartikel Videokompression](https://de.wikipedia.org/wiki/Videokompression)]. Dies ist notwendig, da unkomprimierte Videodateien extrem groß werden können. Als Rechenbeispiel ein fünfminütiges Full HD (1920p zu 1080p) Video mit 60 Bildern pro Sekunde:
+
+```
+1920 Pixel * 1080 Pixel = 2.073.600 Pixel pro Bild
+60fps * 2.073.600 Pixel pro Bild = 124.416.000 Pixel/s
+300 Sekunden * 124.416.000 Pixel/s = 37.324.800.000 Pixel insgesamt
+Mit 24Bit pro Pixel: 3 Byte/Pixel * 37.324.800.000 Pixel = 111.974.400.000 Byte ≈ 112 Gigabyte
+```
+Ziel bei den meisten Kompressionsvarianten ist die Reduktion von Redundanz. Dabei wird zwischen **spatial** und **temporal compression** unterschieden. Hierbei gehen keine Informationen verloren, man spricht von verlustloser Kodierung.
+
+Teilweise wird auch Irrelevanzreduktion betrieben, bei welcher versucht wird diejenigen Informationen auszulassen, welche für den Menschen sowieso nicht wahrnehmbar sind (z.B. Farbunterabtastung durch Reduzierung der Farbinformationen), diese ist aber inhärent verlustbehaftet, da hier immer Informationen verloren gehen.
+
+Ein genereller Überblick kann auch [in diesem Techquickie Video](https://www.youtube.com/watch?v=qbGQBT2Vwvc) gewonnen werden.
+### Spatial Compression
+Spatial compression, auch **intraframe compression**, reduziert die Redundanz in einem einzelnen Frame (von Latein _intra_ innerhalb, innen). Diese Art der Kompression wird zum Beispiel auch bei JPEG Bildern angewendet. Es wird hierbei generell gesprochen versucht, redundante Bildinformationen zu gruppieren und mit Referenzen zu ersetzen. Allgemeine Beispiele für diese Art von Kompression sind [LZSS](https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv%E2%80%93Storer%E2%80%93Szymanski) oder [LZW](https://de.wikipedia.org/wiki/Lempel-Ziv-Welch-Algorithmus).
+
+[Computerphile erklärt in diesem Video](https://www.youtube.com/watch?v=Q2aEzeMDHMA) ein spezielles Beispiel eines solchen Algorithmus, dem "Discrete Cosine Transform" (JPEG DCT). Achtung, es wird mathematisch!
+
+### Temporal Compression (und was zur Hölle sind i-, b- und p-Frames)
+Temporal compression, auch **interframe compression**, reduziert die Redundanz zwischen aufeinanderfolgenden Frames (von Latein _inter_ zwischen). Da sich in einem Video meist nicht jedes Pixel von Frame zu Frame ändert, sondern manche Regionen eventuell sogar das gesamte Video über gleichbleiben, tritt zwischen Frames viel Redundanz auf. Diese wird durch temporal compression so gut wie möglich eliminiert. 
+
+Generell gesprochen wird hierbei die volle Bildinformation (also jedes Pixel einzeln) nur in vereinzelten, jedoch regelmäßigen Frames codiert. Diese werden auch **i-Frames** genannt und sind entsprechend relativ groß ([siehe Rechenbeispiel](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/_new#videokompression)). 
+
+Alle anderen Frames zwischen diesen i-Frames sind entweder **p-Frames** oder **b-Frames**. p-Frames enthalten nur die Änderungen seit dem letzten Frame. Hat ein Video beispielsweise einen statischen Rahmen oder einen Hintergrund, der sich nicht ändert, so müssen diese nicht in jedem Frame codiert werden. Es gibt hierbei Anweisungen für keine Änderung, drehen, verschieben, Farbänderungen usw.. b-Frames funktionieren ähnlich, können hierbei aber auch nachfolgende Frames für Referenzen verwenden. 
+
+Werden beide Techniken richtig angewendet kann so die nötige Datenmenge (oder auch Bitrate, hierzu später mehr) erheblich reduziert werden.
+
+## TODO: Bitrate, Qualität und Auflösung, Codec, Container, Corruptions definieren
