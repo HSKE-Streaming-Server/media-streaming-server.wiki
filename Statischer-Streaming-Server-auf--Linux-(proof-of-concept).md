@@ -5,6 +5,7 @@ Nichts­des­to­trotz möchte ich euch zeigen wie das ganze funktioniert, da ic
 Zunächst habe ich Linux auf einer VirtualBox installiert, da ich selber Windows auf meinem Rechner verwende. Die jeweiligen Downloads dazu habe ich euch hier verlinkt:
 
 [Linux/Ubuntu](https://ubuntu.com/download/desktop)
+
 [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
 Habt ihr die jeweilige Software heruntergalden, kann man mit der Installation von VirtualBox beginnen.
