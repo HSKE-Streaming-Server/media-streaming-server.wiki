@@ -11,7 +11,7 @@ Zunächst habe ich Linux auf einer VirtualBox installiert, da ich selber Windows
 Habt ihr die jeweilige Software heruntergalden, kann man mit der Installation von VirtualBox beginnen.
 Hat man dies erfolgreich erledigt, kann man auch schon mit der Einrichtung einer solchen Virtuellen Box beginnen.
 Dafür startet ihr "VirtualBox.exe" im Verzeichnis "Programme"->"Oracle"->"VirtualBox" (standart installation).
-Danach klicken wir auf "Neu" und wir werden gebeten, einen Namen (frei wählbar) und einen "Typen"->Linux sowie eine "Version"->Ubuntu anzugeben. Danach könnt ihr noch die Größe des Arbeitsspeichers angeben. Anschließend klickt ihr auf "Erzeugen", und ihr könnt die Größe der Festplatte angeben. (den Rest würde ich auf default lassen). Klicken wir nochmal auf "Erzeugen" können wir die VirtualBox im Main Menü sehen. Doch bevor wir sie starten müssen wir noch ein paar Dinge erledigen.
+Danach klicken wir auf "Neu" und wir werden gebeten, einen Namen (frei wählbar) und einen "Typen"->Linux sowie eine "Version"->Ubuntu anzugeben. Danach könnt ihr noch die Größe des Arbeitsspeichers angeben. Anschließend klickt ihr auf "Erzeugen", und ihr könnt die Größe der Festplatte angeben (10GB sind bei diesem Proof of Concept völlig ausreichend, den Rest würde ich auf default lassen). Klicken wir nochmal auf "Erzeugen" können wir die VirtualBox im Main Menü sehen. Doch bevor wir sie starten müssen wir noch ein paar Dinge erledigen.
 
 Klicken wir einmal auf unsere VirtualBox, erscheint rechts eine Auflistung. Hier können wir noch wichtige Settings ändern.
 
