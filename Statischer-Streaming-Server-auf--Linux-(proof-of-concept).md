@@ -17,11 +17,11 @@ Klicken wir einmal auf unsere VirtualBox, erscheint rechts eine Auflistung. Hier
 
 System: 
 
-Machen wir einen Doppelklick auf System erscheint ein "Untermenü". Auf diesem, klicken auf "Prozessor" und können die Anzahl der Kerne erhöhen. (Ich habe 4 eingestellt)
+Machen wir einen Doppelklick auf System erscheint ein "Untermenü". Auf diese klicken wir auf "Prozessor" und können die Anzahl der Kerne erhöhen. (Ich habe 4 eingestellt)
 
 Massenspeicher: 
 
-In diesem Untermenü klicken wir auf das CD-Icon, unter "Controller: IDE". Es erscheint rechts ein Fenster mit "Attribute". Dort klicken wir wieder auf das CD-Icon und wählen die Ubuntu .iso aus.
+In diesem Untermenü klicken wir auf das CD-Icon, unter "Controller: IDE". Es erscheint rechts ein Fenster mit "Attribute". Dort klicken wir wieder auf das CD-Icon und wählen die Ubuntu .iso aus, beziehunsweise wählen wir den Pfad aus, der auf die Datei zeigt.
 
 Netzwerk:
 
