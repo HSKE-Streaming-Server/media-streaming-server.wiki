@@ -14,11 +14,15 @@ Wir benötigen zum Bauen und Ausführen von CUDA-beschleunigten Programmen sowoh
 ### Display-Treiber installieren
 Der Ubuntu Installer installiert bereits eine Variante eines NVIDIA-Treibers bei der Installation von Linux. Diesen können wir getrost überschreiben. Jedoch ist es so, dass zur Installation eines neuen Treibers kein Prozess auf dem System auf die Grafikkarte bzw. den Treiber zugreifen darf. Der X-Server, der das GUI von Ubuntu bereitstellt tut aber genau das. Wir müssen deshalb zunächst Ubuntu ohne den X-Server starten.
 
-Dazu stellen wir als default boottarget einen no-gui mode ein: ```sudo systemctl set-default multi-user.target```
+Hierfür folgendes tun: 
+1. CTRL + ALT + F3
+1. Einloggen
+1. ```sudo -i```
+1. ```systemctl isolate multi-user.target```
+1. Evtl. wieder einloggen und ```sudo -i```
+1. ```modprobe -r nvidia-drm```
 
-Dann rebooten mit `reboot`. Jetzt solltet nur eine Kommandozeile erscheinen, welche nach dem Login fragt. Auftretende Fehler (sofern nicht fatal) können getrost ignoriert werden. 
-
-Login mit User und Passwort, dann  installieren des Display-Treibers mit ```sudo apt install nvidia-driver-<Versionsnummer>```, wobei Versionsnummer die "Latest Long Lived Branch Version" [hier](https://www.nvidia.com/en-us/drivers/unix/) sein sollte. Damit sollte der Displaytreiber installiert sein.
+Login mit User und Passwort, dann installieren des Display-Treibers mit ```sudo apt install nvidia-driver-<Versionsnummer>```, wobei Versionsnummer die "Latest Long Lived Branch Version" [hier](https://www.nvidia.com/en-us/drivers/unix/) sein sollte. Damit sollte der Displaytreiber installiert sein.
 
 Jetzt können wir Ubuntu wieder auf einem Graphical Target starten. Hierzu ```sudo systemctl set-default graphical.target```, dann wieder neustarten mit ```reboot```.
 
