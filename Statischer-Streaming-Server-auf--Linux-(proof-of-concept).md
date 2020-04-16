@@ -3,6 +3,7 @@ Nichts­des­to­trotz möchte ich euch zeigen wie das ganze funktioniert, da ic
 
 ## Linux installieren:
 Zunächst habe ich Linux auf einer VirtualBox installiert, da ich selber Windows auf meinem Rechner verwende. Die jeweiligen Downloads dazu habe ich euch hier verlinkt:
+
 [Linux/Ubuntu](https://ubuntu.com/download/desktop)
 [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
@@ -16,9 +17,11 @@ Klicken wir einmal auf unsere VirtualBox, erscheint rechts eine Auflistung. Hier
 System: 
 
 Machen wir einen Doppelklick auf System erscheint ein "Untermenü". Auf diesem, klicken auf "Prozessor" und können die Anzahl der Kerne erhöhen. (Ich habe 4 eingestellt)
+
 Massenspeicher: 
 
 In diesem Untermenü klicken wir auf das CD-Icon, unter "Controller: IDE". Es erscheint rechts ein Fenster mit "Attribute". Dort klicken wir wieder auf das CD-Icon und wählen die Ubuntu .iso aus.
+
 Netzwerk:
 
 Zu guter Letzt, möchen wir ja auch noch mit der VirtualBox ins Internet gehen können und wöhlen bei "Netzwerk"->"Adapter 1" aus . Dort aktivieren wir "Netwerkadapter aktivieren" und wählen bei "Angeschlossen an:"->"Netzwerkbrücke aus". Als Name habe ich den "Realtek...Family Controller".
