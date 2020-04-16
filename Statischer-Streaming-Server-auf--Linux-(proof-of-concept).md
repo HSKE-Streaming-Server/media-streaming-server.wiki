@@ -1,0 +1,25 @@
+Dieser Guide beschreibt wie der Server "nginx" verwendet werden kann, um einen Media-Stream zu streamen. Das ganze wird auf Linux eingerichtet und dient allerdings nur als proof of concept und wird in Zukunft nicht verwendet, da es zu statisch ist. Wir werden später eine API für diesen Zweck entwickeln.
+Nichts­des­to­trotz möchte ich euch zeigen wie das ganze funktioniert, da ich viel dabei gelernt habe.
+
+## Linux installieren:
+Zunächst habe ich Linux auf einer VirtualBox installiert, da ich selber Windows auf meinem Rechner verwende. Die jeweiligen Downloads dazu habe ich euch hier verlinkt:
+[Linux/Ubuntu](https://ubuntu.com/download/desktop)
+[VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+
+Habt ihr die jeweilige Software heruntergalden, kann man mit der Installation von VirtualBox beginnen.
+Hat man dies erfolgreich erledigt, kann man auch schon mit der Einrichtung einer solchen Virtuellen Box beginnen.
+Dafür startet ihr "VirtualBox.exe" im Verzeichnis "Programme"->"Oracle"->"VirtualBox" (standart installation).
+Danach klicken wir auf "Neu" und wir werden gebeten, einen Namen (frei wählbar) und einen "Typen"->Linux sowie eine "Version"->Ubuntu anzugeben. Danach könnt ihr noch die Größe des Arbeitsspeichers angeben. Anschließend klickt ihr auf "Erzeugen", und ihr könnt die Größe der Festplatte angeben. (den Rest würde ich auf default lassen). Klicken wir nochmal auf "Erzeugen" können wir die VirtualBox im Main Menü sehen. Doch bevor wir sie starten müssen wir noch ein paar Dinge erledigen.
+Klicken wir einmal auf unsere VirtualBox, erscheint rechts eine Auflistung. Hier können wir noch wichtige Settings ändern.
+System: 
+Machen wir einen Doppelklick auf System erscheint ein "Untermenü". Auf diesem, klicken auf "Prozessor" und können die Anzahl der Kerne erhöhen. (Ich habe 4 eingestellt)
+Massenspeicher: 
+In diesem Untermenü klicken wir auf das CD-Icon, unter "Controller: IDE". Es erscheint rechts ein Fenster mit "Attribute". Dort klicken wir wieder auf das CD-Icon und wählen die Ubuntu .iso aus.
+Netzwerk. Zu guter Letzt, möchen wir ja auch noch mit der VirtualBox ins Internet gehen können und wöhlen bei "Netzwerk"->"Adapter 1" aus . Dort aktivieren wir "Netwerkadapter aktivieren" und wählen bei "Angeschlossen an:"->"Netzwerkbrücke aus". Als Name habe ich den "Realtek...Family Controller".
+
+Jetzt können wir endlich die VirtualBox starten. Ist dies geschehen, müsst ihr lediglich Ubuntu nach euren Verhätnissen installieren. Ist die Installation vollendet, können wir auch schon mit dem eigentlichen Stream-Server fortfahren.
+-> To be Continued...
+
+
+
+
