@@ -27,9 +27,39 @@ Netzwerk:
 
 Zu guter Letzt, möchen wir ja auch noch mit der VirtualBox ins Internet gehen können und wöhlen bei "Netzwerk"->"Adapter 1" aus . Dort aktivieren wir "Netwerkadapter aktivieren" und wählen bei "Angeschlossen an:"->"Netzwerkbrücke aus". Als Name habe ich den "Realtek...Family Controller".
 
-Jetzt können wir endlich die VirtualBox starten. Ist dies geschehen, müsst ihr lediglich Ubuntu nach euren Verhätnissen installieren. Ist die Installation vollendet, können wir auch schon mit dem eigentlichen Stream-Server fortfahren.
+Jetzt können wir endlich die VirtualBox starten. Ist dies geschehen, müsst ihr lediglich Ubuntu nach euren Verhältnissen installieren. Ist die Installation vollendet, können wir auch schon mit dem eigentlichen Stream-Server fortfahren.
 
-## Streaming-Server installieren und einrichten...
+## Streaming-Server installieren und einrichten
+
+Zunächst installieren wir  nginx:
+```
+sudo apt update
+sudo apt install nginx
+```
+
+Nach der installation startet der Server automatisch, und wir können schon die erste Website auf "localhost" in der adress-bar des Browsers sehen und legen folgende Ordner-Struktur an:
+
++-- /var
+|   +-- /www
+|       +-- /live
+|           +-- master_3744.m3u8
+|           +-- /master_3744
+|               +-- /00469
+|                   +-- /master_3744_01099.ts
+|                   +-- /master_3744_01100.ts
+|                   +-- /master_3744_01101.ts
+|                   +-- /master_3744_01102.ts
+|                   +-- /master_3744_01103.ts
+|                   +-- /master_3744_01104.ts
+
+
+
+
+
+
+```
+test
+```
 -> To be Continued...
 
 
