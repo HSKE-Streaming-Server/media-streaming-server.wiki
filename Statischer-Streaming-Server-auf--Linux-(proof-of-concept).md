@@ -37,8 +37,10 @@ sudo apt update
 sudo apt install nginx
 ```
 
-Nach der installation startet der Server automatisch, und wir können schon die erste Website auf "localhost" in der adress-bar des Browsers sehen und legen folgende Ordner-Struktur an:
-
+Nach der installation startet der Server automatisch, und wir können schon die erste Website auf "localhost" in der adress-bar des Browsers sehen und legen folgende Ordner/Datei-Struktur an:
+Die Dafür notwendigen Dateien sind im Anhang verfügbar.
+```
+.
 +-- /var
 |   +-- /www
 |       +-- /live
@@ -51,16 +53,56 @@ Nach der installation startet der Server automatisch, und wir können schon die 
 |                   +-- /master_3744_01102.ts
 |                   +-- /master_3744_01103.ts
 |                   +-- /master_3744_01104.ts
+```
 
-
-
-
-
+Zu guter Letzt müssen wir dem Server noch mitteilen, dass es neue Seiten gibt.
+Dafür öffnen wir den Ordner "sites-enabled".
 
 ```
-test
+cd /etc/nginx/sites-enabled
 ```
--> To be Continued...
+
+Dort erstellen wird die datei "live".
+
+```
+sudo nano live
+```
+und schreiben folgendes hinein:
+```
+server {
+       listen 81;
+       listen [::]:81;
+
+       server_name test-server;
+
+	location / {
+	root /var/www/html;
+	index index.html;
+	}
+	location /live/ {
+	root /var/www/;
+	}
+}
+```
+Der Server hört auf den Port :81 und heißt test-server.
+Natürlich könnten wir hier auch noch die index.html verändern, ist aber für unser Beispiel irrelevant.
+
+
+Zum Abschluss müssen wir nun lediglich den Server neu starten:
+```
+sudo service nginx restart
+```
+
+und den Link:
+```
+localhost:81/live/master_3744.m3u8
+```
+in einen Media-Player unsere Wahl eingeben.
+
+(In Browsern wird es ein Cross-Origin Problem geben, was allerdings für dieses Beispiel noch keinen großen Einfluss hat)
+
+
+Falls es Problem gibt, oder Fehler in der Dokumentation sind, gerne bei mir melden.
 
 
 
