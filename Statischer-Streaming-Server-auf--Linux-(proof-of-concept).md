@@ -39,20 +39,20 @@ sudo apt install nginx
 
 Nach der installation startet der Server automatisch, und wir können schon die erste Website auf "localhost" in der adress-bar des Browsers sehen und legen folgende Ordner/Datei-Struktur an:
 Die Dafür notwendigen Dateien sind im Anhang verfügbar.
-```
+```bash
 .
 +-- /var
 |   +-- /www
-|       +-- /live
-|           +-- master_3744.m3u8
-|           +-- /master_3744
-|               +-- /00469
-|                   +-- /master_3744_01099.ts
-|                   +-- /master_3744_01100.ts
-|                   +-- /master_3744_01101.ts
-|                   +-- /master_3744_01102.ts
-|                   +-- /master_3744_01103.ts
-|                   +-- /master_3744_01104.ts
+    |   +-- /live
+        |   +-- master_3744.m3u8
+        |   +-- /master_3744
+            |   +-- /00469
+                |   +-- /master_3744_01099.ts
+                |   +-- /master_3744_01100.ts
+                |   +-- /master_3744_01101.ts
+                |   +-- /master_3744_01102.ts
+                |   +-- /master_3744_01103.ts
+                |   +-- /master_3744_01104.ts
 ```
 
 Zu guter Letzt müssen wir dem Server noch mitteilen, dass es neue Seiten gibt.
@@ -62,7 +62,7 @@ Dafür öffnen wir den Ordner "sites-enabled".
 cd /etc/nginx/sites-enabled
 ```
 
-Dort erstellen wird die datei "live".
+Dort erstellen wir die Datei "live".
 
 ```
 sudo nano live
