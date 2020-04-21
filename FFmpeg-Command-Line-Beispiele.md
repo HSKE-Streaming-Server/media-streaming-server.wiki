@@ -36,7 +36,7 @@ Parameter:
 * `-frag-rap ; Erstellt Sub-Segmente innerhalb von Segmenten`
 * `-bs-switching Wert ; Festlegen des Bitstream-Modus (no -> Generierung von DASH-Inhalten)`
 * `-profile Typ ; `
-`* -out ; Gibt den Namen der Ausgabedatei für MPD an (relativen Pfad).`
+* `-out ; Gibt den Namen der Ausgabedatei für MPD an (relativen Pfad).`
 
 **Commands fuer hardwarebeschleunigtes Transcodieren:**
 
