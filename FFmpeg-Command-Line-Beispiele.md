@@ -1,4 +1,4 @@
-**FFmpeg Transcodierung**
+**FFmpeg Transcodierung:**
 
 Auswal von Inputdatei und Generierung von Outputdatei
 
@@ -6,6 +6,7 @@ Auswal von Inputdatei und Generierung von Outputdatei
 `ffmpeg -i "inputname.format" "outputname.format"`
 
 Wichtige Parameter:
+* `-f Typ ; Angeben eines Formats`
 * `-r:v Wert ; Framerate Video`
 * `-c:v Codecname ; neues Videoencoding`
 * `-c:a Codecname ; neues Audioencoding`
@@ -19,8 +20,23 @@ Wichtige Parameter:
 * `-tune Typ ; Optimierung für Input-Typen für CRF z.B. Wenn der Input ein Film oder eine Animation ist`
 * `-maxrate Wert ; Maximalwert einer variablen Bitrate, muss mit -bufsize verwendet werden`
 * `-bufsize Wert ; Passt im genannten Intervall die Bitrate an (Höhere Bufsize -> Höhere Bitrate-Schwankungen)`
+* `-pix_fmt Typ; Angeben eines Pixel Formats -> Farbunterabtastung (Legt fest wie Pixel in einer Gruppe sich die Farbinformationen teilen)`
 
-Beim Erstellen eines MPEG-DASH Streams wird crf, preset, maxrate und bufsize empfohlen
+Beim Erstellen eines MPEG-DASH Streams wird auf -crf, -preset, -maxrate und -bufsize zurückgegriffen (empfohlen).
+
+**Erstellen einer Manifest-Datei:**
+
+Generierung eines Ordners "output" mit einer Manifest-Datei und konvertiert die mp4-Dateien in Streams in demselbem Verzeichnis 
+
+`MP4Box -dash 2000 -rap -frag-rap  -bs-switching no -profile "dashavc264:live" "output_5000.mp4" "output_2000.mp4"  "output_audio.m4a" -out "output/output.mpd"`
+
+Parameter:
+* `-dash Zeit(ms) ; Segmentiert die Datei mit der angegeben Segmentdauer in Blöcke`
+* `-rap ; Erzwingt, dass Segmente mit zufälligen Zugriffspunkten beginnen (sog. Keyframes). Trotz -dash entspricht die Segmentdauer möglicherweise nicht genau den Anforderungen, da codierte Videodaten nicht geändert werden.`
+* `-frag-rap ; Erstellt Sub-Segmente innerhalb von Segmenten`
+* `-bs-switching Wert ; Festlegen des Bitstream-Modus (no -> Generierung von DASH-Inhalten)`
+* `-profile Typ ; `
+`* -out ; Gibt den Namen der Ausgabedatei für MPD an (relativen Pfad).`
 
 **Commands fuer hardwarebeschleunigtes Transcodieren:**
 
