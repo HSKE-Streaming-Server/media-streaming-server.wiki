@@ -24,7 +24,7 @@ Wichtige Parameter:
 
 Beim Erstellen eines MPEG-DASH Streams wird auf -crf, -preset, -maxrate und -bufsize zurückgegriffen (empfohlen).
 
-**Erstellen einer Manifest-Datei:**
+**Erstellen einer Manifest-Datei (MPEG-DASH):**
 
 Generierung eines Ordners "output" mit einer Manifest-Datei und konvertiert die mp4-Dateien in Streams in demselbem Verzeichnis 
 
