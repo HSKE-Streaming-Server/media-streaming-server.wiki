@@ -90,7 +90,7 @@
 
 ```
 {
-	'source':string
+	'source': string
 }
 ```
 
@@ -102,7 +102,7 @@
 ```
 {
 	'media':[{
-		'id':string,
+		'id':string, (GUID)
 		'name':string,
 		'image':string,
 		'type':string,
@@ -128,10 +128,10 @@
 
 ```
 {
-	'streamid': string, (GUI)
+	'streamid': string, (GUID)
 	'settings': {
 		'video': number, (Preset-ID)
-		'audio': number (Preset-ID)
+		'audio': number  (Preset-ID)
 	}
 }
 ```
@@ -143,7 +143,7 @@
 	'streamlink': string,
 	'actual-settings': {
 		'video': number, (preset-ID)
-		'audio': number (preset-ID)
+		'audio': number  (preset-ID)
 	}
 }
 ```
