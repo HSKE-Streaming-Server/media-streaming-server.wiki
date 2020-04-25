@@ -150,6 +150,16 @@
 
 > Want to get stream settings back, if wanted settings arent suppported
 
+
+<br>
+<br>
+
+---
+
+<br>
+<br>
+
+
 ## `get` http://serveradress/presets
 
 
