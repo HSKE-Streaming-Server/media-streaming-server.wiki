@@ -128,13 +128,10 @@
 
 ```
 {
-	'streamid':string.
-	'settings':{
-		'resolution':{
-			'x':number,
-			'y':number
-		},
-		'bitrate':number
+	'streamid': string, (GUI)
+	'settings': {
+		'video': number, (Preset-ID)
+		'audio': number (Preset-ID)
 	}
 }
 ```
@@ -143,15 +140,33 @@
 
 ```
 {
-	'streamlink':string.
-	'settings':{
-		'resolution':{
-			'x':number,
-			'y':number
-		},
-		'bitrate':number
+	'streamlink': string,
+	'actual-settings': {
+		'video': number, (preset-ID)
+		'audio': number (preset-ID)
 	}
 }
 ```
 
 > Want to get stream settings back, if wanted settings arent suppported
+
+## `get` http://serveradress/presets
+
+
+`response`:
+
+```
+{
+	'video-preset':[{
+		'preset-ID': number, 
+		'resolution-x': number, 
+		'resolution-y': number, 
+		'bitrate': number
+		...}],
+	'audio-preset':[{
+		'preset-ID': number, 
+		'bitrate': number 
+		...}]
+}
+```
+
