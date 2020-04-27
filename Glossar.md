@@ -34,7 +34,7 @@ Werden beide Techniken richtig angewendet kann so die nötige Datenmenge (oder a
 
 ## TODO: Bitrate, Qualität und Auflösung, Codec, Container, Corruptions definieren
 
-In [FFmpeg Command Line Beispiele](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/FFmpeg-Command-Line-Beispiele) wird nur teilweise auf die Funktionsweise der FFmpeg-Parameter eingegangen. In diesem Abschnitt findet Ihr eine detaillierte Erklärung der FFmpeg-Parameter vor.
+In [FFmpeg Command Line Beispiele](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/FFmpeg-Command-Line-Beispiele) wird nur teilweise auf die Funktionsweise der FFmpeg-Parameter eingegangen. In diesem Abschnitt findet Ihr  **einige** FFmpeg-Parameter vor, die einer detaillierten Erklärung bedürfen.
 
 * **-crf**
 
@@ -43,8 +43,46 @@ Der Bereich der CRF-Skala liegt zwischen 0 und 51, wobei 0 verlustfrei, 23 die S
 
 Die übliche Nutzung der CRF liegt im Bereich von 20 - 30 für eine akzeptable Qualität (subjektiv).
 
-Hierbei ist zu beachten, dass -crf bestimmte Formate und nicht alle Codecs unterstützt (H264/H265/VPX wird unterstützt).
+Hierbei ist zu beachten, dass -crf nur bestimmte Formate und nicht alle Codecs unterstützt (H264/H265/VPX wird unterstützt).
 Eine Erhöhung des CRF-Werts um +6 führt zu einer Halbierung der Bitrate/Dateigröße, wohingegen -6 die Bitrate verdoppelt.
 
 * **-preset**
 
+-preset (Voreinstellung) ist eine Liste von mehreren Optionen, die eine bestimmte Kodiergeschwindigkeit im Verhältnis zur Kompressionsrate bietet. 
+
+Eine langsamere Voreinstellung sorgt für eine bessere Komprimierung. In unserem Fall für niedrige Bandbreiten im Bereich von 300 - 800 Kbit/s können wir auf die Optionen `medium, fast, faster` zurückgreifen.
+
+Presets in absteigender Reihenfolge der Encodinggeschwindigkeit:
+
+`1. ultrafast`
+`2. superfast`
+`3. veryfast`
+`4. faster`
+`5. fast`
+`6. medium – default preset`
+`7. slow`
+`8. slower`
+`9. veryslow`
+
+* **-tune**
+
+Mit -tune kann auf die Besonderheiten eines Inputs eingegangen werden und somit eine Optimierung vorgenommen werden. 
+
+1. `film` – use for high quality movie content; lowers deblocking
+2. `animation` – good for cartoons; uses higher deblocking and more reference frames
+3. `grain` – preserves the grain structure in old, grainy film material
+4. `stillimage` – good for slideshow-like content
+5. `fastdecode` – allows faster decoding by disabling certain filters
+6. `zerolatency` – good for fast encoding and low-latency streaming
+7. `psnr` – ignore this as it is only used for codec development
+8. `ssim` – ignore this as it is only used for codec development
+
+* **-profile**
+
+Mit Optionen können die Outputs auf ein bestimmtes H.264-Profil begrenzt werden. Einige Geräte (meist sehr alt oder veraltet) unterstützen nur die eingeschränkteren Profile "Constrained Baseline" oder "Main". Diese Profile können mit -`profile:v- baseline` oder `-profile:v- main` eingestellt werden (nicht empfohlen, da obsolet).
+
+Letztendlich wird bei uns die Einstellung des Profils nicht weiter berücksichtigt, da die meisten modernen Geräte  das "Advanced High Profile" unterstützen. Mit dashavc264:live werden automatisch die Standard-Optionswerte festgelegt, um die Konformität mit dem geeigneten Profil sicherzustellen.
+
+* **-frag-rap**
+
+Alle Fragmente beginnen mit einem Zufallszugriffspunkt. Die Fragmentdauer entspricht möglicherweise nicht genau der, die von `-frag` abgefragt wird, da kodierte Videodaten nicht verändert werden.
