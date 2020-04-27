@@ -30,6 +30,8 @@ Generierung eines Ordners "output" mit einer Manifest-Datei und konvertiert die 
 
 `MP4Box -dash 2000 -rap -frag-rap  -bs-switching no -profile "dashavc264:live" "output_5000.mp4" "output_2000.mp4"  "output_audio.m4a" -out "output/output.mpd"`
 
+`MP4Box` wird zur Generierung von Inhalten verwendet werden, die der MPEG-DASH-Spezifikation entsprechen.
+
 Parameter:
 * `-dash Zeit(ms) ; Segmentiert die Datei mit der angegeben Segmentdauer in Blöcke`
 * `-rap ; Erzwingt, dass Segmente mit zufälligen Zugriffspunkten beginnen (sog. Keyframes). Trotz -dash entspricht die Segmentdauer möglicherweise nicht genau den Anforderungen, da codierte Videodaten nicht geändert werden.`
