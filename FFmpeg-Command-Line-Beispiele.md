@@ -35,7 +35,7 @@ Parameter:
 * `-rap ; Erzwingt, dass Segmente mit zufälligen Zugriffspunkten beginnen (sog. Keyframes). Trotz -dash entspricht die Segmentdauer möglicherweise nicht genau den Anforderungen, da codierte Videodaten nicht geändert werden.`
 * `-frag-rap ; Erstellt Sub-Segmente innerhalb von Segmenten`
 * `-bs-switching Wert ; Festlegen des Bitstream-Modus (no -> Generierung von DASH-Inhalten)`
-* `-profile Typ ; `
+* `-profile Typ ; Nutzung aufgrund von Kompatibilitätsgründen` [siehe Glossar](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Glossar)
 * `-out ; Gibt den Namen der Ausgabedatei für MPD an (relativen Pfad).`
 
 **Commands fuer hardwarebeschleunigtes Transcodieren:**
