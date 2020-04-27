@@ -33,3 +33,18 @@ Alle anderen Frames zwischen diesen i-Frames sind entweder **p-Frames** oder **b
 Werden beide Techniken richtig angewendet kann so die nötige Datenmenge (oder auch Bitrate, hierzu später mehr) erheblich reduziert werden.
 
 ## TODO: Bitrate, Qualität und Auflösung, Codec, Container, Corruptions definieren
+
+In [FFmpeg Command Line Beispiele](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/FFmpeg-Command-Line-Beispiele) wird nur teilweise auf die Funktionsweise der FFmpeg-Parameter eingegangen. In diesem Abschnitt findet Ihr eine detaillierte Erklärung der FFmpeg-Parameter vor.
+
+* **-crf**
+
+Constant Rate Factor (CRF). "Rate control" legt fest, wie viele Bits für jeden Frame verwendet werden. Dies bestimmt letztendlich die Dateigröße und auch die Verteilung der Qualität. 
+Der Bereich der CRF-Skala liegt zwischen 0 und 51, wobei 0 verlustfrei, 23 die Standardeinstellung ist und 51 die schlechteste Qualität darstellt. 
+
+Die übliche Nutzung der CRF liegt im Bereich von 20 - 30 für eine akzeptable Qualität (subjektiv).
+
+Hierbei ist zu beachten, dass -crf bestimmte Formate und nicht alle Codecs unterstützt (H264/H265/VPX wird unterstützt).
+Eine Erhöhung des CRF-Werts um +6 führt zu einer Halbierung der Bitrate/Dateigröße, wohingegen -6 die Bitrate verdoppelt.
+
+* **-preset**
+
