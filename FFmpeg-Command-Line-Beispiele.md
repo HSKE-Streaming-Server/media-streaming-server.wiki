@@ -14,7 +14,7 @@ Wichtige Parameter:
 * `-c:v:2 Codecname ; Videostream 2 der Mediendatei ausgewählt, sofern vorhanden`
 * `-filter:v scale="720:480" ; Auflösung wird auf 480p geändert`
 * `-filter:v scale="720:-i" ; Bildschirmhöhe wird automatisch berechnet - kann bei H.264/H.265 zu problemen führen.`
-* `-crf Wert ; Constant Rate Factor, höherer Wert -> schlechtere Qualität und höhere Kompression, siehe Glossar`
+* `-crf Wert ; Constant Rate Factor, höherer Wert -> schlechtere Qualität und höhere Kompression,` [siehe Glossar](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Glossar)
 * `-q:v Wert (-qp Wert bei H.264/265) ; Variable Bitrate, bestimmt Videoqualität, wird von CRF variabel eingestellt`
 * `-preset Typ ; Gibt die Encodinggeschwindigkeit für CRF an, einstellbar zwischen ultrafast und veryslow`
 * `-tune Typ ; Optimierung für Input-Typen für CRF z.B. Wenn der Input ein Film oder eine Animation ist`
