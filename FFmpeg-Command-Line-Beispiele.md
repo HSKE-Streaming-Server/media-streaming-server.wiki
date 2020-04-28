@@ -6,6 +6,7 @@ Auswal von Inputdatei und Generierung von Outputdatei
 `ffmpeg -i "inputname.format" "outputname.format"`
 
 Wichtige Parameter:
+* `-y ; Überschreiben von Output-Dateien`
 * `-f Typ ; Angeben eines Formats`
 * `-r:v Wert ; Framerate Video`
 * `-c:v Codecname ; neues Videoencoding`
