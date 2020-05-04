@@ -167,14 +167,16 @@
 
 ```
 {
-	'video-preset':[{
-		'preset-ID': number, 
+	'videoPreset':[{
+		'presetID': number, 
+                'displayName':string,
 		'resolution-x': number, 
 		'resolution-y': number, 
 		'bitrate': number
 		...}],
-	'audio-preset':[{
-		'preset-ID': number, 
+	'audioPreset':[{
+		'presetID': number,
+                'displayName':string, 
 		'bitrate': number 
 		...}]
 }
