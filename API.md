@@ -16,17 +16,11 @@
 
 ```
 {
-	'type':string
 	'data':{
-		'token':string,
-			or
-		'username':string,
-		'password':string
+		'token':string
 	}
 }
 ```
-
-> type = 'login' if new login with user credentials, 'token' if cookie verification
 
 `response`: 
 
@@ -34,9 +28,39 @@
 {
 	'success':bool,
 	'userdata':{
+		'username':string
+	}
+}
+```
+
+<br>
+<br>
+
+---
+
+<br>
+<br>
+
+## `post` http://serveradress/login
+
+`body`:
+
+```
+{
+	'data':{
 		'username':string,
-                'token':string,
-		...
+		'password':string
+	}
+}
+```
+
+`response`: 
+
+```
+{
+	'success':bool,
+	'userdata':{
+                'token':string
 	}
 }
 ```
