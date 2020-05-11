@@ -4,9 +4,9 @@
 | FFMPEG         	| GNU lesser General Public License version 2.1 or later (LGPL v2.1+) 	|
 | XAMPP          	| *1                                                                  	|
 | XAMPP->MySQL   	| *2                                                                  	|
-| XAMPP->Appache 	| ?                                                                   	|
+| XAMPP->Appache 	| *3                                                                   	|
 | hls            	|                                                                     	|
-| mpeg-dash      	| *3                                                                    	|
+| mpeg-dash      	| *4                                                                    	|
 | Video.js       	| Licensed under the Apache Livense, Version 2.0                      	|
 | Vue.js         	| The MIT license                                                     	|
 
@@ -168,7 +168,7 @@ Und wenn man Geld damit verdienen sollte, bitte sie darum ein Support-Paket/Leve
 
 ***
 
-Apache HTTP-Server Project
+*3 Apache HTTP-Server Project
 
 [The Apache License, Version 2.0](https://httpd.apache.org/docs/2.4/license.html)
 
@@ -193,7 +193,7 @@ Copyright Brightcove, Inc.
    limitations under the License.
 
 ***
-*3 [MPEG-DASH](https://www.mpegla.com/programs/dash/)
+*4 [MPEG-DASH](https://www.mpegla.com/programs/dash/)
 
 Lizenz-Frei (afaik)
 
