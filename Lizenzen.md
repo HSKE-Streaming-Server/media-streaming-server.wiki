@@ -139,9 +139,9 @@ Keine Gewährleistung
 
 ***
 
-*1
+*1 [XAMPP](https://www.apachefriends.org/de/about.html)
 
-XAMPP ist eine Zusammenstellung von freier Software (vergleichbar mit einer Linux-Distribution), es ist kostenlos erhältlich und darf kostenlos kopiert werden, unter den Bedingungen der GNU General Public Licence. Aber es ist nur die Zusammenstellung von XAMPP, die unter der GPL veröffentlicht wird. 
+XAMPP ist eine Zusammenstellung von freier Software (vergleichbar mit einer Linux-Distribution), es ist kostenlos erhältlich und darf kostenlos kopiert werden, unter den Bedingungen der GNU General Public Licence. Aber es ist nur die Zusammenstellung von XAMPP, die unter der GPL veröffentlicht wird. Bitte überprüfen Sie jede Einzellizenz der enthaltenen Produkte, um einen Überblick zu bekommen über das, was erlaubt und was nicht erlaubt ist. Im Falle der kommerziellen Nutzung bitte einen Blick auf die Produktlizenzen (insbesondere MySQL) werfen. Aus der Sicht vom XAMPP Projekt ist auch eine gewerbliche Nutzung frei.
 
 ***
 
