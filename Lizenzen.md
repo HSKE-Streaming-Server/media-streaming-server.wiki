@@ -16,7 +16,7 @@
 
 ***
 
-Apache License 2:
+[Apache License 2:](https://de.wikipedia.org/wiki/Apache-Lizenz)
 
 Die Software kann frei verwendet, reproduziert, verändert, vertrieben oder verkauft werden. 
 Die Software kann mit anderen Produkten kombiniert und als Paket vertrieben oder verkauft werden. 
@@ -145,7 +145,7 @@ XAMPP ist eine Zusammenstellung von freier Software (vergleichbar mit einer Linu
 
 ***
 
-The MIT license
+[The MIT license](https://github.com/vuejs/vuejs.org/blob/master/LICENSE)
 
 Copyright (c) 2013-present Yuxi Evan You 
 Permission is hereby granted, free of charge, to any person obtaining a copy of  software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
@@ -155,7 +155,7 @@ the software is provided "as is", without warranty of any kind, express or impli
 
 ***
 
-MySQL
+[MySQL](https://www.oreilly.com/library/view/mysql-reference-manual/0596002653/ch01s04.html)
 
 Using the MySQL software for free under GPL
 You can use the MySQL software for free under the GPL:
@@ -165,9 +165,18 @@ When using the MySQL software internally in your company.
 When you use the MySQL Database Software in conjunction with a web server, you do not need a commercial license. This is true even if you run a commercial web server that uses MySQL server, because you are not selling an embedded MySQL version yourself. However, in this case we would like you to purchase MySQL support because the MySQL software is helping your enterprise.
 
 Und wenn man Geld damit verdienen sollte, bitte sie darum ein Support-Paket/Level zu kaufen, was allerdings keine Pflicht ist.
+
 ***
 
-Video.js
+Apache HTTP-Server Project
+
+[The Apache License, Version 2.0](https://httpd.apache.org/docs/2.4/license.html)
+
+
+***
+
+
+[Video.js](https://github.com/videojs/video.js/blob/master/LICENSE)
 
 Copyright Brightcove, Inc.
 
