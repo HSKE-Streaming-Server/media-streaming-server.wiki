@@ -6,7 +6,7 @@
 | XAMPP->MySQL   	| *2                                                                  	|
 | XAMPP->Appache 	| ?                                                                   	|
 | hls            	|                                                                     	|
-| mpeg-dash      	|                                                                     	|
+| mpeg-dash      	| *3                                                                    	|
 | Video.js       	| Licensed under the Apache Livense, Version 2.0                      	|
 | Vue.js         	| The MIT license                                                     	|
 
@@ -155,7 +155,7 @@ the software is provided "as is", without warranty of any kind, express or impli
 
 ***
 
-[MySQL](https://www.oreilly.com/library/view/mysql-reference-manual/0596002653/ch01s04.html)
+*2 [MySQL](https://www.oreilly.com/library/view/mysql-reference-manual/0596002653/ch01s04.html)
 
 Using the MySQL software for free under GPL
 You can use the MySQL software for free under the GPL:
@@ -191,4 +191,9 @@ Copyright Brightcove, Inc.
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+
+***
+*3 [MPEG-DASH](https://www.mpegla.com/programs/dash/)
+
+Lizenz-Frei (afaik)
 
