@@ -87,7 +87,15 @@
 <br>
 <br>
 
-## `get` http://serveradress/categories
+## `post` http://serveradress/categories
+
+`body`:
+
+```
+{
+	'token':string,
+}
+```
 
 `response`: 
 
@@ -181,8 +189,15 @@
 <br>
 
 
-## `get` http://serveradress/presets
+## `post` http://serveradress/presets
 
+`body`:
+
+```
+{
+	'token':string,
+}
+```
 
 `response`:
 
