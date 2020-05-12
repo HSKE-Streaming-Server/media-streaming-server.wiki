@@ -16,9 +16,7 @@
 
 ```
 {
-	'data':{
-		'token':string
-	}
+	'token':string
 }
 ```
 
@@ -47,10 +45,8 @@
 
 ```
 {
-	'data':{
-		'username':string,
-		'password':string
-	}
+	'username':string,
+	'password':string
 }
 ```
 
@@ -68,36 +64,37 @@
 <br>
 <br>
 
----
 
-<br>
-<br>
-
-## `post` http://serveradress/source
+## `post` http://serveradress/logout
 
 `body`:
 
 ```
 {
-	'type':string
+	'token':string,
 }
 ```
-
-> type = video, music, etc...
 
 `response`: 
 
 ```
 {
-	'sources':[{
-		'id':string,
-		'name':string,
-		'image':string,
-		'type':string,
-		'description':string,
-		...
-	}]
+	'success':bool,
 }
+```
+---
+
+<br>
+<br>
+
+## `get` http://serveradress/categories
+
+`response`: 
+
+```
+[
+    "category1", "category2", ...
+]
 ```
 
 <br>
@@ -114,11 +111,11 @@
 
 ```
 {
-	'source': string
+	'category': string
 }
 ```
 
-> source = ZDF, DMAX, etc...
+> source = ZDF, DMAX, Television, Radio, etc...
 
 
 `response`: 
