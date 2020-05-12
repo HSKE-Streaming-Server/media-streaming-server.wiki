@@ -6,9 +6,12 @@
 | XAMPP->MySQL   	| *2                                                                  	|
 | XAMPP->Appache 	| *3                                                                   	|
 | hls            	|                                                                     	|
-| mpeg-dash      	| *4                                                                    	|
+| mpeg-dash      	| *4                                                                    |
 | Video.js       	| Licensed under the Apache Livense, Version 2.0                      	|
 | Vue.js         	| The MIT license                                                     	|
+| Visual Studio 2019 Community        	|                                                      	|
+| Rider         	|                                                      	                |
+| Linux         	|                                                      	                |
 
 ***
 
