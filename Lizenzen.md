@@ -12,6 +12,8 @@
 | Visual Studio 2019 Community        	|                                                      	|
 | Rider         	|                                                      	                |
 | Linux         	|                                                      	                |
+| Bootstrap         	|                                                      	                |
+| MediathekView        	|                                                      	                |
 
 ***
 
