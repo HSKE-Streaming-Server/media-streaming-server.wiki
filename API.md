@@ -119,6 +119,7 @@
 
 ```
 {
+        'token': string
 	'category': string
 }
 ```
@@ -157,6 +158,7 @@
 
 ```
 {
+        'token': string
 	'streamid': string, (GUID)
 	'settings': {
 		'video': number, (Preset-ID)
