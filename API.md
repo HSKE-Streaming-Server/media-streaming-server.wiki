@@ -161,8 +161,8 @@
         'token': string
 	'streamid': string, (GUID)
 	'settings': {
-		'video': number, (Preset-ID)
-		'audio': number  (Preset-ID)
+		'VideoPresetId': number, (Preset-ID)
+		'AudioPresetId': number  (Preset-ID)
 	}
 }
 ```
