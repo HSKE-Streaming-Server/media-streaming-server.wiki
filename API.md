@@ -208,8 +208,8 @@
 	'videoPreset':[{
 		'presetID': number, 
                 'displayName':string,
-		'resolution-x': number, 
-		'resolution-y': number, 
+		'resolutionX': number, 
+		'resolutionY': number, 
 		'bitrate': number
 		...}],
 	'audioPreset':[{
