@@ -171,7 +171,7 @@
 
 ```
 {
-	'streamlink': string,
+	'stream_link': string,
 	'actual-settings': {
 		'video': number, (preset-ID)
 		'audio': number  (preset-ID)
