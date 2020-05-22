@@ -9,11 +9,11 @@
 | mpeg-dash      	| *4                                                                    |
 | Video.js       	| Licensed under the Apache Livense, Version 2.0                      	|
 | Vue.js         	| The MIT license                                                     	|
-| Visual Studio 2019 Community        	|                                                      	|
-| Rider         	|                                                      	                |
-| Linux         	|                                                      	                |
-| Bootstrap         	|                                                      	                |
-| MediathekView        	|                                                      	                |
+| Visual Studio 2019 Community        	| *5                                                    	|
+| Rider         	| *6                                                      	                |
+| Linux         	| *7                                                      	                |
+| Bootstrap         	| The MIT License (MIT) + *8                                                    	                
+| MediathekView        	| GNU General Public License v3.0 + *9                                                     	                |
 
 ***
 
@@ -202,3 +202,77 @@ Copyright Brightcove, Inc.
 
 Lizenz-Frei (afaik)
 
+***
+*5 [Visual Studio Community](https://visualstudio.microsoft.com/de/vs/community/)
+
+Einzelpersonen
+
+Ein einzelner Entwickler kann mit Visual Studio Community eigene kostenlose oder kostenpflichtige Apps erstellen.
+
+Organisationen
+
+Eine unbegrenzte Anzahl Benutzer innerhalb einer Organisation kann Visual Studio Community für die folgenden Szenarien verwenden: in Schulungsumgebungen, für die akademische Forschung oder für die Beteiligung an Open Source-Projekten.
+
+Alle anderen Verwendungsszenarien:
+In Organisationen, die nicht zur Kategorie „Enterprise“ gehören, dürfen bis zu fünf Benutzer Visual Studio Community verwenden. In Organisationen der Kategorie „Enterprise“ (definiert als solche, die mehr als 250 PCs einsetzen oder einen Jahresumsatz von mehr als 1 Mio. US-Dollar erwirtschaften) ist eine über die oben beschriebenen Szenarien zu Open Source, akademischer Forschung oder Schulungszwecken hinausgehende Nutzung nicht erlaubt.
+[weitere Informationen](https://visualstudio.microsoft.com/de/license-terms/mlt031819/)
+
+***
+*6 [Rider](https://www.jetbrains.com/student/license_educational.html)
+
+Kurzer Auszug:
+
+3.1. Unless the Toolbox Subscription has expired or this Agreement is terminated in accordance with Section 10, and subject to the terms and conditions specified herein, JetBrains grants You a non-exclusive and non-transferable right to use each Product covered by the Toolbox Subscription for non-commercial, educational purposes only (including conducting academic research or providing educational services) for a period of 1 (one) year as follows:
+
+(A) You may:
+
+(i) Install and use any version of the Product covered by the Toolbox Subscription and listed at https://www.jetbrains.com/student on any number of Clients and on any operating system supported by the Product; use software for non-commercial, educational purposes only, including conducting academic research or providing educational services; and
+(ii) Make one backup copy of the Product solely for archival purposes/security backup.
+
+(B) You may not:
+
+(i) Rent, lease, reproduce, modify, adapt, create derivative works of, distribute, sell or transfer the Product;
+(ii) Provide access to the Product or Your JetBrains Account or the right to use the Product to a third party;
+(iii) Reverse engineer, decompile, disassemble, modify, translate, or make any attempt to discover the source code of, the Product;
+(iv) Remove or obscure any proprietary or other notices contained in the Product; or
+(v) Use Products for any commercial purposes.
+
+***
+
+*7 [Linux/Ubuntu](https://ubuntu.com/legal/terms)
+
+
+***
+
+*8 [Bootstrap](https://github.com/twbs/bootstrap/blob/master/LICENSE)
+
+A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
+
+Permission:
+
+Commercial use
+Modification
+Distribution
+Private use 
+
+Limitations:
+
+Liability
+Warranty
+
+***
+
+*9 [MediathekView](https://github.com/mediathekview/MediathekView/blob/master/LICENSE.md)
+
+Permissions:
+
+Commercial use
+Modification
+Distribution
+Patent use
+Private use 
+
+Limitations:
+
+Liability
+Warranty
