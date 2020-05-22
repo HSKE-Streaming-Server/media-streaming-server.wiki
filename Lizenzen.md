@@ -248,31 +248,32 @@ Kurzer Auszug:
 
 A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
 
-Permission:
+_Permission:_
 
-Commercial use
-Modification
-Distribution
-Private use 
+* Commercial use
+* Modification
+* Distribution
+* Private use 
 
-Limitations:
 
-Liability
-Warranty
+_Limitations:_
+
+* Liability
+* Warranty
 
 ***
 
 *9 [MediathekView](https://github.com/mediathekview/MediathekView/blob/master/LICENSE.md)
 
-Permissions:
+_Permissions:_
 
-Commercial use
-Modification
-Distribution
-Patent use
-Private use 
+* Commercial use
+* Modification
+* Distribution
+* Patent use
+* Private use 
 
-Limitations:
+_Limitations:_
 
-Liability
-Warranty
+* Liability
+* Warranty
