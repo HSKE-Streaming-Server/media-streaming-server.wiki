@@ -8,5 +8,6 @@ Außerdem sollten diese Module nicht auskommentiert sein:
 
 
 
+
 Auf Linux stehen uns weiterhin Unix-Sockets zur IPC zur Verfügung. Diese sollten nach Möglichkeit statt Weiterleitung über HTTP genutzt werden, da sie eine Verbesserung der Performance mit sich bringen.
 Hierfür stattdessen die Zeile: `ProxyPass "/api/" "unix:/tmp/kestrel-api.sock|http://localhost/"`
