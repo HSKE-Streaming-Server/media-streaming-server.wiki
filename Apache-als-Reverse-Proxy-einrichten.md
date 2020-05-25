@@ -3,10 +3,8 @@ Um unsere API vom Netz aus aufrufbar zu machen, wollen wir Apache als Reverse Pr
 Dafür brauchen wir in der Apache Konfiguration (unter Linux: `/opt/lampp/etc/httpd.conf`, unter Windows C:\xampp\apache\conf\httpd.conf) einen one-liner:
 `ProxyPass "/api" "http://localhost:5000"`. Diesen hängen wir einfach ans Ende der Konfigurationsfile an. 
 Außerdem sollten diese Module nicht auskommentiert sein: 
-- LoadModule proxy_module modules/mod_proxy.so
-- LoadModule proxy_http_module modules/mod_proxy_http.so
-
-
+   - LoadModule proxy_module modules/mod_proxy.so
+   - LoadModule proxy_http_module modules/mod_proxy_http.so
 
 
 Auf Linux stehen uns weiterhin Unix-Sockets zur IPC zur Verfügung. Diese sollten nach Möglichkeit statt Weiterleitung über HTTP genutzt werden, da sie eine Verbesserung der Performance mit sich bringen.
