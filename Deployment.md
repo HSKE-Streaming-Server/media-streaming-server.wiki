@@ -2,7 +2,7 @@ Vorraussetzungen:
 
 * Apache & MySQL (bevorzugt XAMPP)
 * .NET Core Runtime 2.0+ & ASP.NET Core Runtime
-* ffmpeg
+* ffmpeg installieren und als PATH hinzufügen
 * Beide git Repositories heruntergeladen
 
 1. Apache & MySQL starten (mit XAMPP über Interface)
