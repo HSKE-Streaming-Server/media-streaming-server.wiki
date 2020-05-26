@@ -219,4 +219,33 @@
 		...}]
 }
 ```
+<br>
+<br>
+
+## `post` http://serveradress/keepalive
+
+`body`:
+
+```
+{
+        'token': string
+	'audiopreset': number, (preset-ID)
+	'videopreset': number, (preset-ID)
+	'transcodedVideoUri': string, (.mpd path)
+
+}
+```
+
+`response`: 
+
+```
+{
+	
+}
+```
+
+<br>
+<br>
+
+---
 
