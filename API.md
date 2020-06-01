@@ -249,3 +249,30 @@
 
 ---
 
+<br>
+<br>
+
+## `post` http://serveradress/detail
+
+`body`:
+
+```
+{
+        'token': string
+	'streamId': string
+}
+```
+
+
+`response`: 
+
+```
+{
+	'id':string, (GUID)
+	'name':string,
+	'image':string,
+	'type':string,
+	'description':string,
+	...
+}
+```
