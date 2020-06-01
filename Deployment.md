@@ -1,3 +1,25 @@
+## Deployment mit Docker
+Benötigt werden hierzu die Docker Engine und docker-compose.
+Für Windows Home (mindestens Version 2004 mit WSL 2): https://docs.docker.com/docker-for-windows/install-windows-home/
+
+Für Windows Pro/Edu/Enterprise oder besser: https://docs.docker.com/docker-for-windows/install/
+
+Für Linux: https://docs.docker.com/engine/install/ubuntu/ und https://docs.docker.com/compose/install/
+### Debug Builds
+Im Root-Verzeichnis dieses Projekts befindet sich eine docker-compose.yaml Datei. Diese definiert alle Services, welche nötig sind um einen Debug Build der Applikation auszuführen.
+
+1. Zunächst einmal alle Container bauen `docker-compose build`
+2. Gebaute Container starten: `docker-compose up`
+3. Client Repository bauen: Im Client Verzeichnis `npm install && npm run build`
+4. Inhalt des `dist` Verzeichnisses nach `/web/webroot` im Server-Repository kopieren
+
+Der Service sollte nun unter `localhost:80` erreichbar sein.
+
+### Release Builds
+Geplant, aber momentan noch nicht verfügbar.
+
+## Traditionelles Deployment
+
 Vorraussetzungen: 
 
 * Apache & MySQL (bevorzugt XAMPP)
