@@ -1,1 +1,1 @@
-Full Script, mit TV, Radio und verschiedenen Mediatheken: https://gist.github.com/DominikWiesner/eae0105f8d881785f6539beba9b6eba0
+Full Script, mit TV, Radio und verschiedenen Mediatheken: https://gist.github.com/niklasstich/05858b124fafa464dc96a9bbbf6448ef
