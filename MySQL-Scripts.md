@@ -2,3 +2,6 @@ Full Script, mit TV, Radio und verschiedenen Mediatheken: https://gist.github.co
 
 Stand 07.06.2020 (Veraltete Links wurden entfernt)
 https://gist.github.com/DominikWiesner/571a858c927cc1a6f3275c939a503f05
+
+Login-Data Script
+https://gist.github.com/DominikWiesner/81d59ab988ce65a445f7d9927df2a6a5
