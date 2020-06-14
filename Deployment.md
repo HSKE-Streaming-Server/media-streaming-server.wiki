@@ -15,27 +15,27 @@ Betriebssystem: Linux
 ### 9. SUNDTEK TVStick(optional)
 
 # Installation
-
+ToDo: installtion unter Linux 
 ### 1. ffmpeg installieren
 Download ffmpeg: https://www.ffmpeg.org/download.html
 (Windows)ffmpeg Umgebungsvariable setzen: https://blog.dotmat.de/2017/05/12/windows-eigene-umgebungsvariablen/ 
 
 ### 2. .Net Core Runtime herunterladen und installieren
 
-3. ASP.Net Core Runtime herunterladen und installieren
+### 3. ASP.Net Core Runtime herunterladen und installieren
 
 Entweder XAMPP oder Apache und MySQL einzeln nutzen (Reverse-Proxy einrichten)
-4. Apache
+### 4. Apache
 
-5. MySql
+### 5. MySql
 
-6. Python installieren
+### 6. Python installieren
 Downloaden Python:
 Installieren: 
 (Windows) Python als Umgebungsvariable hinzufügen
 (Linux) 
 
 
-7. Docker (Weiterentwicklung)
+### 7. Docker (Weiterentwicklung)
 
-8. SUNDTEK TV-Stick (optional)
+### 8. SUNDTEK TV-Stick (optional)
