@@ -6,7 +6,6 @@ ToDo: Über das Projekt
 ### 2. [Glossar](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Glossar)
 ### 3. [Aufbau](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Aufbau)
 ### 4. [Deployment](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Deployment)
-### 5. [Entwicklung](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Entwicklung)
 
 
 
