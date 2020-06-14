@@ -30,8 +30,8 @@ Entweder XAMPP oder Apache und MySQL einzeln nutzen (Reverse-Proxy einrichten)
 ### 5. MySql
 
 ### 6. Python installieren
-Downloaden Python:
-Installieren: 
+Downloaden Python: https://www.python.org/downloads/release/python-382/
+Installieren:  
 (Windows) Python als Umgebungsvariable hinzufügen
 (Linux) 
 
