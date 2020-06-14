@@ -1,3 +1,0 @@
-# Mit Linux
-
-# Mit Windows
