@@ -2,10 +2,12 @@
 Die folgende Liste stellt eine Übersicht aller benötigten Komponenten dar, um das komplette Projekt auf einem Server zu installieren.
 
 1. ffmpeg
-2. .Net Core
-3. Apache
-4. MySQL
-5. ...
+2. .Net Core Runtime (ab v. 2.0)
+3. ASP.NET Core Runtime
+4. Apache
+5. MySQL
+6. ...
+7. SUNDTEK TVStick(optional)
 
 # Installation
 
