@@ -4,38 +4,131 @@ ToDo: genaue Bezeichnung TV-Stick, genau Beschreibung der Linuxversionen, Deploy
 
 Betriebssystem: Linux
 
-### 1. ffmpeg
-### 2. .Net Core Runtime (ab v. 2.0)
-### 3. ASP.NET Core Runtime
-### 4. XAMPP (beinhaltet Punkt 5 und 6)
-### 5. Apache HTTP Server()
-### 6. MySQL ()
-### 7. Python (3.8.2)
-### 8. Docker (Weiterentwicklung)
-### 9. SUNDTEK TVStick(optional)
+## 1. ffmpeg
+## 2. .Net Core SDK(ab v. 2.0)(recommend v. 3.1)
+## 3. XAMPP (v. 7.4.7-0)
+Hinweis: Für die Entwicklung wurde XAMPP verwendet. XAMPP beinhaltet 4., 5. und 6. diese können aber auch als einzelne Programme separat installiert werden.
+
+### 4. Apache HTTP Server(v. 2.4.43)
+       
+### 5. MySQL
+       
+### 6. phpMyAdmin (v5.0.2)
+
+
+## 7. Python (3.8.2)
+## 8. Docker (Weiterentwicklung)
+## 9. SUNDTEK TVStick(optional)
 
 # Installation
 ToDo: installtion unter Linux 
-### 1. ffmpeg installieren
-Download ffmpeg: https://www.ffmpeg.org/download.html
-(Windows)ffmpeg Umgebungsvariable setzen: https://blog.dotmat.de/2017/05/12/windows-eigene-umgebungsvariablen/ 
+## 1. ffmpeg installieren
 
-### 2. .Net Core Runtime herunterladen und installieren
+### 1.1 Download ffmpeg: https://www.ffmpeg.org/download.html, https://github.com/FFmpeg/FFmpeg 
 
-### 3. ASP.Net Core Runtime herunterladen und installieren
+### Clone: https://github.com/FFmpeg/FFmpeg.git
+
+### (Windows)ffmpeg Umgebungsvariable setzen: https://blog.dotmat.de/2017/05/12/windows-eigene-umgebungsvariablen/ 
+
+## 2. .Net Core 3.1 herunterladen und installieren
+
+### 2.1 Download .Net Core 3.1 SDK: https://dotnet.microsoft.com/download 
 
 Entweder XAMPP oder Apache und MySQL einzeln nutzen (Reverse-Proxy einrichten)
-### 4. Apache
+## 3. XAMPP herunterladen und installieren
 
-### 5. MySql
+### 3.1 Download v.7.2.31 oder höher: https://www.apachefriends.org/download.html
 
-### 6. Python installieren
-Downloaden Python: https://www.python.org/downloads/release/python-382/
-Installieren:  
-(Windows) Python als Umgebungsvariable hinzufügen
-(Linux) 
+### 3.2 Apache konfigurieren
+
+Um unsere API vom Netz aus aufrufbar zu machen, wollen wir Apache als Reverse Proxy einrichten. Das bedeutet, dass wenn Apache eine Request an "http://localhost/api/[...]" bekommt, diese an unseren Kestrel Application Server (welcher unsere API ausführt) weiterleitet. 
+
+Dafür brauchen wir in der Apache Konfiguration (unter Linux: `/opt/lampp/etc/httpd.conf`, unter Windows C:\xampp\apache\conf\httpd.conf) einen one-liner:
+`ProxyPass "/api" "http://localhost:5000"`. Diesen hängen wir einfach ans Ende der Konfigurationsfile an. 
+Außerdem sollten diese Module nicht auskommentiert sein: 
+   - LoadModule proxy_module modules/mod_proxy.so
+   - LoadModule proxy_http_module modules/mod_proxy_http.so
+
+Auf Linux stehen uns weiterhin Unix-Sockets zur IPC zur Verfügung. Diese sollten nach Möglichkeit statt Weiterleitung über HTTP genutzt werden, da sie eine Verbesserung der Performance mit sich bringen.
+Hierfür stattdessen die Zeile: `ProxyPass "/api/" "unix:/tmp/kestrel-api.sock|http://localhost/"`
+
+## 7. Python installieren
+
+### Downloaden Python: https://www.python.org/downloads/release/python-382/
+
+### Installieren:  
+(Windows) Anleitung wie bei ffmpeg. Python als Umgebungsvariable hinzufügen
+(Linux) Anleitung: https://docs.python-guide.org/starting/install3/linux/
 
 
 ### 7. Docker (Weiterentwicklung)
 
+Es ist mittels Rider möglich, eine .NET Core Applikation in einem Docker Container zu debuggen.
+## Schritte:
+1. Jetbrains Rider installieren und mit Studentenkonto aktivieren (bei erstem Starten darauf achten, nicht ausversehen das Docker Plugin zu deaktivieren).
+In den Docker Einstellungen muss eventuell noch 'Expose daemon without TLS' aktiviert werden, sonst mag der Docker daemon nicht mit unserem Rider reden :/
+
+![](https://i.imgur.com/29pzMHw.png)
+
+2. Settings > Build, Execution, ... > Docker > Tools überprüfen, ob korrekt (evtl. .exe bei Windows auswählen)
+
+![](https://i.imgur.com/d8l3ucz.png)
+
+3. 'Edit Configurations'
+
+![](https://i.imgur.com/E6qTxsr.png)
+
+4. Neue Konfiguration mit docker-compose anlegen
+
+![](https://i.imgur.com/9USTtba.png)
+
+5. Folgende Werte anlegen (wenn der Server beim Werte ändern plötzlich rot wird, überprüfen ob Docker Service/Daemon läuft, evtl. muss eine eigene Konfiguration unter 'Create new...' angelegt werden.)
+
+![](https://i.imgur.com/KdJ02jO.png)
+
+6. Jetzt können mit Klick auf Debug alle Services gestartet werden. An den API Container wird automatisch ein Remote Debugger angehängt, der es uns ermöglicht, diesen Container voll zu debuggen. Konsolenlogs der Container sind zu finden unter Services > Docker > Compose: docker-compose.yaml > [Dropdown] > [...]_api_1 usw.
+
+![](https://i.imgur.com/Nmb1Z9X.png)
+
 ### 8. SUNDTEK TV-Stick (optional)
+
+# Setup
+## Treiberinstallation auf Linux
+Neuestes Installationsskript [hier](http://sundtek.de/media/sundtek_netinst.sh) herunterladen und als root ausführen.
+Danach ```mediaclient --installstreamer``` um die Serverkomponente zu installieren.
+Der Sundtek-Server startet nach jedem Neustart des Rechners automatisch über eine Servicekomponente.
+
+## Einrichtung des Streamingservers
+Der Streamingserver ist jederzeit unter http://localhost:22000 zu erreichen. Zuerst muss ein Sendersuchlauf mit dem Tuner durchgeführt werden. Dafür unter 'Setup' den richtigen Stick auswählen, dann Setup starten und mit der richtigen Übertragungsform einrichten. Danach sind alle Sender unter TV/Radio -> Alle zu finden. 
+
+Nun muss eine Playlist erstellt werden, hierfür Klick oben rechts auf Setup, dann Playlist-Namen eingeben und Enter. Es sollten jetzt alle Free-TV- und Radiosender ausgewählt werden. Diese sind anzeigbar indem die drei mit einem Schloss gekennzeichneten Kategorien abgewählt werden. Danach können alle Sender einmal angeklickt werden um sie in die Playlist zu übernehmen.
+
+Nun sollte der Streamingserver bereits funktionstüchtig sein, dies kann mittels dem VLC-Player getestet werden. Hierfür unter Universal Plug'n'Play den Server auswählen und unter TV-Channels einen Sender auswählen.
+
+## Technische Einzelheiten
+Je nach Setup des Rechners sollten im VLC-Player mehrere Instanzen des Sundtek-Servers zu sehen sein. 
+* ```<RECHNERNAME>:tunX``` (IP bei mir 10.195.0.190), wobei X die Numerierung des Tuners ist. Hierbei handelt es sich direkt um den Tuner. Bei Multituner Sticks können hier auch noch mehrere Einträge zu sehen sein.
+* ```<RECHNERNAME>:lo``` (IP immer 127.0.0.1 oder Hostname localhost), die Instanz des Sundtek-Servers auf dem lokalen Loopback Netzwerk Interfaces.
+* ```<RECHNERNAME>:<INTERFACENAME>``` (IP = Interfaceaddresse, bei mir z.B. 192.168.178.30), diverse Instanzen des Sundtek-Servers auf anderen Netzwerk Interfaces.
+
+Vorallem bei einem Multituner-Setup sollte darauf geachtet werden, nicht direkt den Tuner sondern einen der anderen Instanzen anzusteuern, damit der Content aller Tuner (sowie evtl. Aufnahmen und andere Medien) abgerufen werden kann.
+
+# Streaming
+## Server und UPnP Advertising
+Der Sundtek-Server gibt sich selbst über UPnP frei, das bedeutet alle UPnP-fähigen Clients im Netzwerk können ihn sehen und auf ihn zugreifen. Es werden zum einen alle TV- und Radio-Kanäle unter "TV Channels" freigegeben, des weiteren alle erstellten Playlists sowie "Media" und "Recorded TV". Was "Media" ist habe ich noch nicht herausgefunden, jedoch kann über das Webinterface die Aufzeichnung von Sendungen konfiguriert und geplant werden.
+
+## Streams
+Alle Streams werden über HTTP übertragen. Die entsprechenden Links können z.B. über VLC extrahiert werden. Sie sind in dem Format: ```http://<IP_ADDRESS>:22000/stream/<CHANNEL>```, also beispielsweise ist das Erste über http://localhost:22000/stream/Das%20Erste zu erreichen.
+
+Streamprotokoll: TO BE DETERMINED (mit Wireshark)
+
+Streamformat: MPEG-TS mit mehreren Streams: Video, Audio, Teletext, Spur für Taube usw.
+
+
+# Nützliche Kommandos und Informationen
+* ```mediaclient --installstreamer``` zum Installieren des UPnP Streaming-Servers
+* ```mediaclient -e``` zum Enumerieren aller angeschlossener Tuner-Sticks, ihres Status' und der Unix-Pfade der entsprechenden Tunerkomponenten
+* ```mediaclient --lc``` zeigt an, welche Prozesse auf welche Geräte zugreifen (Achtung: Unix Geräte! 1 Tuner beinhaltet mehr als ein Unix Gerät!)
+* ```sudo systemctl status sundtek.service``` und ```sudo systemctl restart sundtek.service```, respektive Status des Sundtek Services anzeigen und neustarten (Linux Grundwissen!).
+* Momentan habe ich manchmal noch Probleme damit, den Tuner aus seinem Tiefschlaf zu erwecken. Grund dafür muss noch geklärt werden, evtl. mittels Sundtek Support 
+* Das Sundtek Forum (https://support.sundtek.de/) erweist sich zwar als gute Informationsquelle, scheint aber von Sundtek etwas vernachlässigt zu werden. Es gibt teilweise Threads aus 2017 mit grundlegenden Feature Requests, die bis heute nicht implementiert wurden (Paradebeispiel: https://support.sundtek.com/index.php?topic=2343.0).
