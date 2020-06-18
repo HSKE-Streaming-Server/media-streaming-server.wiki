@@ -24,7 +24,7 @@ Hinweis: Für die Entwicklung wurde XAMPP verwendet. XAMPP beinhaltet 4., 5. und
 ToDo: installtion unter Linux 
 ## 1. ffmpeg installieren
 
-### 1.1 Download ffmpeg: https://www.ffmpeg.org/download.html, https://github.com/FFmpeg/FFmpeg 
+### 1.1 Download ffmpeg: https://www.ffmpeg.org/download.html oder unter https://github.com/FFmpeg/FFmpeg 
 
 ### Clone: https://github.com/FFmpeg/FFmpeg.git
 
