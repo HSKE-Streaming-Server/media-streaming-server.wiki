@@ -63,7 +63,7 @@ Login-Data Script
 https://gist.github.com/DominikWiesner/81d59ab988ce65a445f7d9927df2a6a5
 
 
-## 7. Python installieren
+## 4. Python installieren
 
 ### Downloaden Python: https://www.python.org/downloads/release/python-382/
 
@@ -72,9 +72,9 @@ https://gist.github.com/DominikWiesner/81d59ab988ce65a445f7d9927df2a6a5
 (Linux) Anleitung: https://docs.python-guide.org/starting/install3/linux/
 
 
-### 7. Docker (Weiterentwicklung)
+## 5. Docker (Weiterentwicklung)
 
-Es ist mittels Rider möglich, eine .NET Core Applikation in einem Docker Container zu debuggen.
+### Es ist mittels Rider möglich, eine .NET Core Applikation in einem Docker Container zu debuggen.
 ### Schritte:
 1. Jetbrains Rider installieren und mit Studentenkonto aktivieren (bei erstem Starten darauf achten, nicht ausversehen das Docker Plugin zu deaktivieren).
 In den Docker Einstellungen muss eventuell noch 'Expose daemon without TLS' aktiviert werden, sonst mag der Docker daemon nicht mit unserem Rider reden :/
@@ -101,7 +101,7 @@ In den Docker Einstellungen muss eventuell noch 'Expose daemon without TLS' akti
 
 ![](https://i.imgur.com/Nmb1Z9X.png)
 
-### 8. SUNDTEK TV-Stick (optional)
+## 6. SUNDTEK TV-Stick (optional)
 
 ### Setup
 ### Treiberinstallation auf Linux
