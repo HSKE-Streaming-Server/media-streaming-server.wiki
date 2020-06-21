@@ -4,6 +4,10 @@
 
 # Server
 ## API
+
+<details>
+   <summary>List</summary>
+
 ### `get` http://serveradress
 
 `response`: Website
@@ -232,7 +236,12 @@
 }
 ```
 
+</details>
+
 ## ffmpeg
+
+<details>
+   <summary>Details</summary>
 
 **FFmpeg Transcodierung:**
 
@@ -295,7 +304,12 @@ Video -> H264, Audio -> Copy
 Video -> H264, Audio -> AAC 32k/s
 ```ffmpeg -hwaccel cuda -hwaccel_output_format cuda -i source2.webm -c:v h264_nvenc -c:a libfdk_aac -profile:a aac_he_v2 -b:a 32k output.ts```
 
+</details>
+
 # Datenbank (MySQL)
+
+<details>
+   <summary>Details</summary>
 
 | Name       	| ID          	| Name        	| Category    	| Tunersource 	| LiveStream 	| ImageLocation 	| Link         	|
 |------------	|-------------	|-------------	|-------------	|-------------	|------------	|---------------	|--------------	|
@@ -345,3 +359,4 @@ Enthält eine URI, die auf ein Bild, z.B. eine Videos/einer Sendung verweist. So
 
 Enthält eine URI, die auf eine Resource/einen Content verweist. Diese wird als Input (-I) für FFMPEG verwendet.
 
+</details>
