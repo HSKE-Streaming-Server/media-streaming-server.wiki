@@ -32,6 +32,9 @@ Alle anderen Frames zwischen diesen i-Frames sind entweder **p-Frames** oder **b
 
 Werden beide Techniken richtig angewendet kann so die nötige Datenmenge (oder auch Bitrate, hierzu später mehr) erheblich reduziert werden.
 
+## Ressource/Content
+Als Ressource oder Content wird eine kleinst mögliche abspielbare Einheit bezeichnet. Dabei kann es sich zum Beispiel um ein Video in einer Online-Mediathek wie ARD handeln oder um einen Internet Live-Stream wie er beispielsweise von zdf angeboten wird.
+
 ## TODO: Bitrate, Qualität und Auflösung, Codec, Container, Corruptions definieren
 
 In [FFmpeg Command Line Beispiele](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/FFmpeg-Command-Line-Beispiele) wird nur teilweise auf die Funktionsweise der FFmpeg-Parameter eingegangen. In diesem Abschnitt findet Ihr  **einige** FFmpeg-Parameter vor, die einer detaillierten Erklärung bedürfen.
