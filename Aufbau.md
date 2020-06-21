@@ -318,12 +318,13 @@ Video -> H264, Audio -> AAC 32k/s
 <details>
    <summary>Details</summary>
 
-| Name       	| ID          	| Name        	| Category    	| Tunersource 	| LiveStream 	| ImageLocation 	| Link         	|
-|------------	|-------------	|-------------	|-------------	|-------------	|------------	|---------------	|--------------	|
-| Datentyp   	| varchar(40) 	| varchar(50) 	| varchar(50) 	| bit(1)      	| bit(1)     	| varchar(250)  	| varchar(250) 	|
-| Constraint 	| NOT NULL    	| NOT NULL    	| NOT NULL    	| NOT NULL    	| NOT NULL   	| DEFAULT NULL  	| NOT NULL     	|
+| Name       	| ID          	| Name        	| Category    	| Tunersource 	| LiveStream 	| ImageLocation 	| Link         	| Description    	|
+|------------	|-------------	|-------------	|-------------	|-------------	|------------	|---------------	|--------------	| --------------	|
+| Datentyp   	| varchar(40) 	| varchar(100) 	| varchar(20) 	| bit(1)      	| bit(1)     	| varchar(250)  	| varchar(250) 	| varchar(350) 		|
+| Constraint 	| NOT NULL    	| NOT NULL    	| NOT NULL    	| NOT NULL    	| NOT NULL   	| DEFAULT NULL  	| NOT NULL     	| DEFAULT NULL 		|
 
 ***
+Ressource/Content siehe (Glossar)[https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Glossar]
 
 ****ID****
 
@@ -365,5 +366,12 @@ Enthält eine URI, die auf ein Bild, z.B. eine Videos/einer Sendung verweist. So
 ****Link****
 
 Enthält eine URI, die auf eine Resource/einen Content verweist. Diese wird als Input (-I) für FFMPEG verwendet.
+
+***
+
+
+****Description****
+
+Die Beschreibung kann bis zu 350 Zeichen umfassen und soll dem Benutzer einen Eindruck über den Content geben.
 
 </details>
