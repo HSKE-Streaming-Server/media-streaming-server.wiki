@@ -24,7 +24,29 @@
 
 ![](https://raw.githubusercontent.com/HSKE-Streaming-Server/media-streaming-server/WikiPics/views_components_final.png)
 
+## Architektur
 
+In diesem Projekt wird Flux als Design Muster verwendet, um die alle Daten in Client zu verwalten. 
+Flux ist die Anwendungsarchitektur, die Facebook zum Erstellen clientseitiger Webanwendungen verwendet. Es ergänzt die zusammensetzbaren Ansichtskomponenten durch die Verwendung eines unidirektionalen Datenflusses.
+Flux struktur besteht aus verschidenen Stationen, die die Daten durch gehen sollen.
+
+Actions, Mutations, und States.
+
+![](https://facebook.github.io/flux/img/overview/flux-simple-f8-diagram-1300w.png)
+
+In dem Vue Komponent wird ein Action durch “dispatch” aufgerufen, ` store.dispatch("source/fetchAllSources", routeTo.params.source)`
+
+in der Funktion fetchAllMedia wird ein “Mutations” durch commit aufgerufen. `commit("SET_ALL_Sources", response.data);`
+
+Als Mutation SET_ALL_MEDIA wird ein State media gesetzt, und gespeichert. Damit man diese Daten irrgendwo in der Applikation zugreifen kann. `SET_ALL_Sources(state, sources) {
+    state.media = media;
+  }` 
+
+Eine der Vorteile für dies Pattern ist: es wird nicht notwendig die selbe funktion in mehreren Komponenten aufzurufen., sondern eine Funktion wird in eine .js Datei gespeichert und immer von ein Action aufgerufen wird.
+
+### Struktur: 
+
+![](https://i.imgur.com/XQbf2rb.png)
 
 </details>
 
