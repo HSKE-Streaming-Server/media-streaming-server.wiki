@@ -5,7 +5,7 @@ ToDo: genaue Bezeichnung TV-Stick, genau Beschreibung der Linuxversionen, Deploy
 Betriebssystem: Linux
 
 <details>
-   <summary> Ceckliste</summary>
+   <summary> Checkliste</summary>
 
 
 
