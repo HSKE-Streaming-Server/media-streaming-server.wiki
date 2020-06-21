@@ -88,43 +88,7 @@ https://gist.github.com/DominikWiesner/acf6d8f723a0d2c359a133e03b52bc69
 (Windows) Anleitung wie bei ffmpeg. Python als Umgebungsvariable hinzufügen
 (Linux) Anleitung: https://docs.python-guide.org/starting/install3/linux/
 
-
-## 5. Docker (Weiterentwicklung)
-
-<details>
-   <summary>Guide</summary>
-
-### Es ist mittels Rider möglich, eine .NET Core Applikation in einem Docker Container zu debuggen.
-
-### Schritte:
-
-1. Jetbrains Rider installieren und mit Studentenkonto aktivieren (bei erstem Starten darauf achten, nicht ausversehen das Docker Plugin zu deaktivieren).
-In den Docker Einstellungen muss eventuell noch 'Expose daemon without TLS' aktiviert werden, sonst mag der Docker daemon nicht mit unserem Rider reden :/
-
-![](https://i.imgur.com/29pzMHw.png)
-
-2. Settings > Build, Execution, ... > Docker > Tools überprüfen, ob korrekt (evtl. .exe bei Windows auswählen)
-
-![](https://i.imgur.com/d8l3ucz.png)
-
-3. 'Edit Configurations'
-
-![](https://i.imgur.com/E6qTxsr.png)
-
-4. Neue Konfiguration mit docker-compose anlegen
-
-![](https://i.imgur.com/9USTtba.png)
-
-5. Folgende Werte anlegen (wenn der Server beim Werte ändern plötzlich rot wird, überprüfen ob Docker Service/Daemon läuft, evtl. muss eine eigene Konfiguration unter 'Create new...' angelegt werden.)
-
-![](https://i.imgur.com/KdJ02jO.png)
-
-6. Jetzt können mit Klick auf Debug alle Services gestartet werden. An den API Container wird automatisch ein Remote Debugger angehängt, der es uns ermöglicht, diesen Container voll zu debuggen. Konsolenlogs der Container sind zu finden unter Services > Docker > Compose: docker-compose.yaml > [Dropdown] > [...]_api_1 usw.
-
-![](https://i.imgur.com/Nmb1Z9X.png)
-</details>
-
-  ## 6. SUNDTEK TV-Stick (optional)
+  ## 5. SUNDTEK TV-Stick (optional)
 
 <details>
    <summary>Guide</summary>
@@ -176,4 +140,69 @@ Streamformat: MPEG-TS mit mehreren Streams: Video, Audio, Teletext, Spur für Ta
 * Momentan habe ich manchmal noch Probleme damit, den Tuner aus seinem Tiefschlaf zu erwecken. Grund dafür muss noch geklärt werden, evtl. mittels Sundtek Support 
 * Das Sundtek Forum (https://support.sundtek.de/) erweist sich zwar als gute Informationsquelle, scheint aber von Sundtek etwas vernachlässigt zu werden. Es gibt teilweise Threads aus 2017 mit grundlegenden Feature Requests, die bis heute nicht implementiert wurden (Paradebeispiel: https://support.sundtek.com/index.php?topic=2343.0).
 </details>
+</details>
+
+## Deployment mit Docker
+
+<details>
+   <summary>Installationsanleitung</summary>
+
+
+
+Benötigt werden hierzu die Docker Engine und docker-compose.
+Für Windows Home (mindestens Version 2004 mit WSL 2): https://docs.docker.com/docker-for-windows/install-windows-home/
+
+Für Windows Pro/Edu/Enterprise oder besser: https://docs.docker.com/docker-for-windows/install/
+
+Für Linux: https://docs.docker.com/engine/install/ubuntu/ und https://docs.docker.com/compose/install/
+### Debug Builds
+Im Root-Verzeichnis dieses Projekts befindet sich eine docker-compose.yaml Datei. Diese definiert alle Services, welche nötig sind um einen Debug Build der Applikation auszuführen.
+
+1. Zunächst einmal alle Container bauen `docker-compose build`
+2. Gebaute Container starten: `docker-compose up`
+3. Client Repository bauen: Im Client Verzeichnis `npm install && npm run build`
+4. Inhalt des `dist` Verzeichnisses nach `docker/web/webroot` im Server-Repository kopieren
+
+Der Service sollte nun unter `localhost:80` erreichbar sein.
+
+### Release Builds
+
+Geplant, aber momentan noch nicht verfügbar.
+
+## Debuggen mit Docker 
+
+<details>
+   <summary>Guide</summary>
+
+### Es ist mittels Rider möglich, eine .NET Core Applikation in einem Docker Container zu debuggen.
+
+### Schritte:
+
+1. Jetbrains Rider installieren und mit Studentenkonto aktivieren (bei erstem Starten darauf achten, nicht ausversehen das Docker Plugin zu deaktivieren).
+In den Docker Einstellungen muss eventuell noch 'Expose daemon without TLS' aktiviert werden, sonst mag der Docker daemon nicht mit unserem Rider reden :/
+
+![](https://i.imgur.com/29pzMHw.png)
+
+2. Settings > Build, Execution, ... > Docker > Tools überprüfen, ob korrekt (evtl. .exe bei Windows auswählen)
+
+![](https://i.imgur.com/d8l3ucz.png)
+
+3. 'Edit Configurations'
+
+![](https://i.imgur.com/E6qTxsr.png)
+
+4. Neue Konfiguration mit docker-compose anlegen
+
+![](https://i.imgur.com/9USTtba.png)
+
+5. Folgende Werte anlegen (wenn der Server beim Werte ändern plötzlich rot wird, überprüfen ob Docker Service/Daemon läuft, evtl. muss eine eigene Konfiguration unter 'Create new...' angelegt werden.)
+
+![](https://i.imgur.com/KdJ02jO.png)
+
+6. Jetzt können mit Klick auf Debug alle Services gestartet werden. An den API Container wird automatisch ein Remote Debugger angehängt, der es uns ermöglicht, diesen Container voll zu debuggen. Konsolenlogs der Container sind zu finden unter Services > Docker > Compose: docker-compose.yaml > [Dropdown] > [...]_api_1 usw.
+
+![](https://i.imgur.com/Nmb1Z9X.png)
+</details>
+
+
 </details>
