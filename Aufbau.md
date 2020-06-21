@@ -3,6 +3,15 @@
 <details>
    <summary>Description</summary>
 
+## Paketdiagramm
+
+![](https://raw.githubusercontent.com/HSKE-Streaming-Server/media-streaming-server/WikiPics/Paketdiagramm.jpg)
+
+## Sequenzdiagramm
+
+![](https://raw.githubusercontent.com/HSKE-Streaming-Server/media-streaming-server/WikiPics/Sequenzdiagramm.jpg)
+
+
 
 </details>
 
@@ -10,6 +19,12 @@
 
 <details>
    <summary>Description</summary>
+
+## View Komponenten 
+
+![](https://raw.githubusercontent.com/HSKE-Streaming-Server/media-streaming-server/WikiPics/views_components_final.png)
+
+
 
 </details>
 
