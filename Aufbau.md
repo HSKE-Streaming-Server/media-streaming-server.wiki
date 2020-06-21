@@ -1,6 +1,17 @@
 # Design
 
+<details>
+   <summary>Description</summary>
+
+
+</details>
+
 # Client
+
+<details>
+   <summary>Description</summary>
+
+</details>
 
 # Server
 
