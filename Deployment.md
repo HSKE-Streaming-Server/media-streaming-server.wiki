@@ -93,8 +93,11 @@ https://gist.github.com/DominikWiesner/acf6d8f723a0d2c359a133e03b52bc69
 
 <details>
    <summary>Guide</summary>
+
 ### Es ist mittels Rider möglich, eine .NET Core Applikation in einem Docker Container zu debuggen.
+
 ### Schritte:
+
 1. Jetbrains Rider installieren und mit Studentenkonto aktivieren (bei erstem Starten darauf achten, nicht ausversehen das Docker Plugin zu deaktivieren).
 In den Docker Einstellungen muss eventuell noch 'Expose daemon without TLS' aktiviert werden, sonst mag der Docker daemon nicht mit unserem Rider reden :/
 
