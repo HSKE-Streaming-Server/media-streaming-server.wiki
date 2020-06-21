@@ -5,7 +5,7 @@
 # Server
 
 <details>
-   <summary>List</summary>
+   <summary>Description</summary>
 
 
 ## API
