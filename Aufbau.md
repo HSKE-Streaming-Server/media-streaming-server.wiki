@@ -22,7 +22,7 @@
 
 ## View Komponenten 
 
-![](https://raw.githubusercontent.com/HSKE-Streaming-Server/media-streaming-server/WikiPics/views_components_final.png)
+![](https://raw.githubusercontent.com/HSKE-Streaming-Server/media-streaming-server/WikiPics/ClientKomponenten.png)
 
 ## Architektur
 
@@ -54,7 +54,7 @@ Einer der Vorteile dieses Patterns ist: es wird nicht notwendig die selbe funkti
 
 #### local testing
 
-for local testing, it might be neccessary to add tis line to the `.htaccess` inside the apache's webroot.
+for local testing, it might be neccessary to add this line to the `.htaccess` inside the apache's webroot.
 
 ```
 Header set Access-Control-Allow-Origin "*"
