@@ -46,7 +46,7 @@ ToDo: installtion unter Linux
 ### 2.1 Download .Net Core 3.1 SDK: https://dotnet.microsoft.com/download 
 
 Entweder XAMPP oder Apache und MySQL einzeln nutzen (Reverse-Proxy einrichten)
-## 3. XAMPP herunterladen und installieren
+## 3. XAMPP herunterladen und installieren (beinhaltet Datenbank-Setup)
 
 <details>
    <summary>Guide</summary>
@@ -139,10 +139,24 @@ Streamformat: MPEG-TS mit mehreren Streams: Video, Audio, Teletext, Spur für Ta
 * ```sudo systemctl status sundtek.service``` und ```sudo systemctl restart sundtek.service```, respektive Status des Sundtek Services anzeigen und neustarten (Linux Grundwissen!).
 * Momentan habe ich manchmal noch Probleme damit, den Tuner aus seinem Tiefschlaf zu erwecken. Grund dafür muss noch geklärt werden, evtl. mittels Sundtek Support 
 * Das Sundtek Forum (https://support.sundtek.de/) erweist sich zwar als gute Informationsquelle, scheint aber von Sundtek etwas vernachlässigt zu werden. Es gibt teilweise Threads aus 2017 mit grundlegenden Feature Requests, die bis heute nicht implementiert wurden (Paradebeispiel: https://support.sundtek.com/index.php?topic=2343.0).
-</details>
+
 </details>
 
-## Deployment mit Docker
+  ## 6. Letzte Schritte
+
+1. Apache & MySQL starten (mit XAMPP über Interface)
+1. `GrabberTestScript.sql` in phpmyadmin Interface ausführen, um Testdatenbank zu bekommen
+1. Reverse Proxy in apache Config einrichten (siehe [hier](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Apache-als-Reverse-Proxy-einrichten)), danach Apache reloaden/restarten
+1. `TranscoderConfig.json` und `GrabberConfig.json` anpassen (speziell MySql User und Passwort)
+1. Client bauen (`npm install && npm run build`), dann alle Files aus `dist` in webroot kopieren
+1. Server bauen (`dotnet build`)
+1. Server ausführen (`dotnet run [PATH_TO_API_DLL]`)
+
+Um den API Server richtig zu deployen, noch extra `dotnet publish`, dann den entstandenen Ordner an eine geeignete Stelle verschieben. Sonst debug build.
+
+</details>
+
+# Deployment mit Docker
 
 <details>
    <summary>Installationsanleitung</summary>
