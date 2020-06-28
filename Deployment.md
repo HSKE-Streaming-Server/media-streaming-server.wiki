@@ -175,7 +175,7 @@ Im Root-Verzeichnis dieses Projekts befindet sich eine docker-compose.yaml Datei
 1. Zunächst einmal alle Container bauen `docker-compose build`
 2. Gebaute Container starten: `docker-compose up`
 3. Client Repository bauen: Im Client Verzeichnis `npm install && npm run build`
-4. Inhalt des `dist` Verzeichnisses nach `docker/web/webroot` im Server-Repository kopieren
+4. Inhalt des `dist` Verzeichnisses nach `docker/web/webroot` im Server-Repository kopieren (z.B. ``cd dist && cp * ../../media-streaming-server/docker/web/webroot``)
 
 Der Service sollte nun unter `localhost:80` erreichbar sein.
 
