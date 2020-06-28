@@ -156,7 +156,7 @@ Um den API Server richtig zu deployen, noch extra `dotnet publish`, dann den ent
 
 </details>
 
-# Deployment mit Docker
+# Deployment mit Docker (empfohlen!)
 
 <details>
    <summary>Installationsanleitung</summary>
