@@ -92,7 +92,9 @@ Danach sollten folgenden Module (unter Windows in der CMD und unter Linux in der
 Die Befehle lauten (für Windows wie für Linux)
 
 pip install requests==2.23.0
+
 pip install PyMySQL==0.9.3
+
 pip install pandas==1.0.3
 
   ## 5. SUNDTEK TV-Stick (optional)
