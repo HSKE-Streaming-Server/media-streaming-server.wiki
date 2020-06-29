@@ -86,7 +86,14 @@ https://gist.github.com/DominikWiesner/acf6d8f723a0d2c359a133e03b52bc69
 
 ### Installieren:  
 (Windows) Anleitung wie bei ffmpeg. Python als Umgebungsvariable hinzufügen
-(Linux) Anleitung: https://docs.python-guide.org/starting/install3/linux/
+(Linux) Anleitung: https://docs.python-guide.org/starting/install3/linux/ (Ebenso sollte pip wie in der Anleitung beschrieben installiert werden)
+
+Danach sollten folgenden Module (unter Windows in der CMD und unter Linux in der BASH) installiert werden.
+Die Befehle lauten (für Windows wie für Linux)
+
+pip install requests==2.23.0
+pip install PyMySQL==0.9.3
+pip install pandas==1.0.3
 
   ## 5. SUNDTEK TV-Stick (optional)
 
