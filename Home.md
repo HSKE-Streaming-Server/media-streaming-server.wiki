@@ -1,5 +1,5 @@
 ## Einleitungstext: 
-Media-Streaming-Server ist im Rahmen eines Hochschulprojekts entstanden.
+Media-Streaming-Server ist im Rahmen eines Hochschulprojekts an der HS Kempten entstanden.
 
 ## Inhalt:
 ### 1. [Anforderungen](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Anforderungen)
