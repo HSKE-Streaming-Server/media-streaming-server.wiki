@@ -1,6 +1,5 @@
 # Checkliste benötigte Komponenten
 Die folgende Liste stellt eine Übersicht aller benötigten Komponenten dar, um das komplette Projekt auf einem Server zu installieren.
-ToDo: genaue Bezeichnung TV-Stick, genau Beschreibung der Linuxversionen, Deployment unter Windows??
 
 Betriebssystem: Linux
 
