@@ -179,6 +179,18 @@ Für Windows Home (mindestens Version 2004 mit WSL 2): https://docs.docker.com/d
 Für Windows Pro/Edu/Enterprise oder besser: https://docs.docker.com/docker-for-windows/install/
 
 Für Linux: https://docs.docker.com/engine/install/ubuntu/ und https://docs.docker.com/compose/install/
+
+### Hinweis: Unter Windows muss HyperV und Virtualisierung aktiviert sein
+
+Anleitung: https://docs.microsoft.com/de-de/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v
+
+Virtualisierung der CPU:
+
+Dies kann im Taskmanager schnell überprüft werden unter dem Tab Leistung die CPU Anklicken und im rechten unteren Teil findet man die Virtualisierung.
+
+Anleitung: https://support.bluestacks.com/hc/de/articles/115003174386-Wie-kann-ich-Virtualisierung-VT-auf-meinem-PC-aktivieren-
+
+
 ### Debug Builds
 Im Root-Verzeichnis dieses Projekts befindet sich eine docker-compose.yaml Datei. Diese definiert alle Services, welche nötig sind um einen Debug Build der Applikation auszuführen.
 
