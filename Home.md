@@ -1,5 +1,5 @@
 ## Einleitungstext: 
-ToDo: Über das Projekt
+Media-Streaming-Server ist im Rahmen eines Hochschulprojekts entstanden.
 
 ## Inhalt:
 ### 1. [Anforderungen](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Anforderungen)
