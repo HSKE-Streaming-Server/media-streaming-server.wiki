@@ -30,7 +30,6 @@ Hinweis: Für die Entwicklung wurde XAMPP verwendet. XAMPP beinhaltet 4., 5. und
 <details>
    <summary>Installationsanleitung</summary>
 
-ToDo: installtion unter Linux 
 
 ## 1. ffmpeg installieren
 
