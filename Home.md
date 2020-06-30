@@ -8,6 +8,6 @@ ToDo: Über das Projekt
 ### 4. [Deployment](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Deployment)
 
 
-
-[FFmpeg CUDA](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Compile-Guide:-FFmpeg-mit-CUDA-HWaccel-Support-auf-Linux)
+### 5. [Proof of Concept](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Statischer-Streaming-Server-auf--Linux-(proof-of-concept))
+### 6. [FFmpeg CUDA](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Compile-Guide:-FFmpeg-mit-CUDA-HWaccel-Support-auf-Linux)
 
