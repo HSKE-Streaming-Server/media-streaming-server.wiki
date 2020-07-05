@@ -4,7 +4,7 @@ Media-Streaming-Server ist im Rahmen eines Hochschulprojekts an der HS Kempten e
 ## Inhalt:
 ### 1. [Anforderungen](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Anforderungen)
 ### 2. [Glossar](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Glossar)
-### 3. [Aufbau](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Aufbau)
+### 3. [Aufbau](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Aufbau-(Client&Server))
 ### 4. [Deployment](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Deployment)
 
 
