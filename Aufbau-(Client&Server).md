@@ -5,11 +5,11 @@
 
 ## Paketdiagramm
 
-![](https://raw.githubusercontent.com/HSKE-Streaming-Server/media-streaming-server/WikiPics/Paketdiagramm.jpg)
+![](https://raw.githubusercontent.com/HSKE-Streaming-Server/media-streaming-server/master/pics/server_package_diagram.jpg)
 
 ## Sequenzdiagramm
 
-![](https://raw.githubusercontent.com/HSKE-Streaming-Server/media-streaming-server/WikiPics/Sequenzdiagramm.jpg)
+![](https://raw.githubusercontent.com/HSKE-Streaming-Server/media-streaming-server/master/pics/squenzdiagramm.jpg)
 
 
 
@@ -22,7 +22,7 @@
 
 ## View Komponenten 
 
-![](https://raw.githubusercontent.com/HSKE-Streaming-Server/media-streaming-server/WikiPics/ClientKomponenten.png)
+![](https://raw.githubusercontent.com/HSKE-Streaming-Server/media-streaming-server/master/pics/ClientKomponenten.png)
 
 ## Architektur
 
