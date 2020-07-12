@@ -154,8 +154,7 @@ Streamformat: MPEG-TS mit mehreren Streams: Video, Audio, Teletext, Spur für Ta
 
 1. Apache & MySQL starten (mit XAMPP über Interface)
 1. `GrabberTestScript.sql` in phpmyadmin Interface ausführen, um Testdatenbank zu bekommen
-1. Reverse Proxy in apache Config einrichten (siehe [hier](https://github.com/HSKE-Streaming-Server/media-streaming-server/wiki/Apache-als-Reverse-Proxy-einrichten)), danach Apache reloaden/restarten
-1. `TranscoderConfig.json` und `GrabberConfig.json` anpassen (speziell MySql User und Passwort)
+1. Reverse Proxy in apache Config einrichten, danach Apache neu starten
 1. Client bauen (`npm install && npm run build`), dann alle Files aus `dist` in webroot kopieren
 1. Server bauen (`dotnet build`)
 1. Server ausführen (`dotnet run [PATH_TO_API_DLL]`)
